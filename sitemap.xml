@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://liyang.me/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/"/>
+    <lastmod>2026-12-12</lastmod><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/"/>
+    <lastmod>2026-12-12</lastmod><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/about.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/about.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/experience.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/experience.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/experience.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/experience.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/experience.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/experience.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/experience.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/experience.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/activities.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/activities.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/activities.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/activities.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/activities.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/activities.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/activities.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/activities.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/build.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/build.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/build.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/build.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/build.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/build.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/works.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/works.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/works.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/works.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/works.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/works.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/works.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/works.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/speaker.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/speaker.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/speaker.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/speaker.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/contact.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/contact.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/privacy.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://liyang.me/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://liyang.me/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://liyang.me/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://liyang.me/privacy.html"/>
+    <lastmod>2026-12-12</lastmod><priority>0.3</priority>
+  </url>
+</urlset>

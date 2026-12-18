@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("echoli-theme"),
+            p = new URLSearchParams(location.search).get("theme");
+          if (p === "light" || p === "dark") t = p;
+          if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script>
+    <title>Speaking & Media · Leon Li (李扬) · Embodied AI OS / DORA</title>
+    <meta
+      name="description"
+      content="Talk topics, track record, and on-site requirements for inviting Leon Li to speak on embodied AI OS, DORA, robotics middleware, and open-source communities." />
+    <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0C1112" />
+    <meta name="author" content="Leon Li (李扬)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta property="og:site_name" content="Leon Li (李扬)" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:title" content="Speaking &amp; Media · Leon Li (李扬) · Embodied AI OS / DORA" />
+    <meta
+      property="og:description"
+      content="Talk topics, track record, and on-site requirements for inviting Leon Li to speak on embodied AI OS, DORA, robotics middleware, and open-source communities." />
+    <meta property="og:image" content="https://liyang.me/assets/img/og-cover.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Leon Li (李扬) — Systems Architect / Embodied AI OS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Speaking &amp; Media · Leon Li (李扬) · Embodied AI OS / DORA" />
+    <meta
+      name="twitter:description"
+      content="Talk topics, track record, and on-site requirements for inviting Leon Li to speak on embodied AI OS, DORA, robotics middleware, and open-source communities." />
+    <meta name="twitter:image" content="https://liyang.me/assets/img/og-cover.jpg" />
+    <meta name="twitter:image:alt" content="Leon Li (李扬) — Systems Architect / Embodied AI OS" />
+    <link rel="canonical" href="https://liyang.me/en/speaker.html" />
+    <link rel="alternate" hreflang="zh-CN" href="https://liyang.me/speaker.html" />
+    <link rel="alternate" hreflang="en" href="https://liyang.me/en/speaker.html" />
+    <link rel="alternate" hreflang="x-default" href="https://liyang.me/speaker.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://liyang.me/en/speaker.html" />
+    <link rel="stylesheet" href="../assets/styles.min.css?v=20261212a" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://liyang.me/en/speaker.html#page",
+        "url": "https://liyang.me/en/speaker.html",
+        "name": "Speaking & Media · Leon Li (李扬) · Embodied AI OS / DORA",
+        "description": "Talk topics, track record, and on-site requirements for inviting Leon Li to speak on embodied AI OS, DORA, robotics middleware, and open-source communities.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://liyang.me/#website",
+          "url": "https://liyang.me/",
+          "name": "Leon Li（李扬）",
+          "inLanguage": ["zh-CN", "en"]
+        },
+        "about": {
+          "@type": "Person",
+          "@id": "https://liyang.me/#person",
+          "name": "Leon Li",
+          "alternateName": "李扬",
+          "url": "https://liyang.me/"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://liyang.me/assets/img/og-cover.jpg",
+          "width": 1200,
+          "height": 630
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-head" id="siteHead">
+      <div class="shell head-in">
+        <a class="brand" href="index.html" aria-label="Leon Li (李扬) — home"><b>Leon Li</b><span>李扬</span></a>
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a><a href="works.html">Works</a
+          ><a href="about.html">About</a><a href="experience.html">Experience</a
+          ><a href="activities.html">Activities</a><a href="build.html">Co-build</a><a href="speaker.html" aria-current="page">Speaking</a><a href="contact.html">Contact</a>
+        </nav>
+        <a class="head-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
+        <details class="menu">
+          <summary aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M3 5h14M3 10h14M3 15h14" fill="none" stroke="currentColor" stroke-width="1.7" />
+            </svg>
+          </summary>
+          <div class="menu-panel" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+            <div class="menu-head">
+              <span class="menu-brand">Leon Li <i>李扬</i></span
+              ><button class="menu-close" type="button" aria-label="Close menu">
+                <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 4l12 12M16 4L4 16" fill="none" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </button>
+            </div>
+            <nav class="menu-nav" aria-label="Main navigation">
+              <a href="index.html">Home</a><a href="works.html">Works</a
+              ><a href="about.html">About</a><a href="experience.html">Experience</a
+              ><a href="activities.html">Activities</a><a href="build.html">Co-build</a><a href="speaker.html" aria-current="page">Speaking</a><a href="contact.html">Contact</a>
+            </nav>
+            <div class="menu-util">
+              <div class="menu-block">
+                <span class="menu-label">Language</span>
+                <div class="menu-langs">
+                  <a class="menu-lang" href="../speaker.html"
+                    ><span class="flag"><img src="../assets/img/china.svg" alt="" aria-hidden="true" /></span
+                    ><span>中文</span><span class="menu-check">✓</span></a
+                  ><a class="menu-lang is-active" href="speaker.html"
+                    ><span class="flag"
+                      ><svg viewBox="0 0 60 40" aria-hidden="true">
+                        <rect width="60" height="40" fill="#012169" />
+                        <path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8" />
+                        <path d="M0 0l60 40M60 0L0 40" stroke="#C8102E" stroke-width="4" />
+                        <path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12" />
+                        <path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7" /></svg></span
+                    ><span>English</span><span class="menu-check">✓</span></a
+                  >
+                </div>
+              </div>
+              <div class="menu-block">
+                <span class="menu-label">Theme</span
+                ><button class="menu-theme" type="button" data-theme-toggle aria-label="Switch theme">
+                  <span data-theme-label>Dark</span><span class="menu-switch" aria-hidden="true"><i></i></span>
+                </button>
+              </div>
+              <a class="btn menu-cta" href="contact.html">Let’s talk <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </details>
+        <div class="head-tools">
+          <div class="lang-switch" data-lang-switch>
+            <button
+              class="lang-btn"
+              type="button"
+              aria-expanded="false"
+              aria-haspopup="listbox"
+              aria-label="Change language">
+              <span class="flag"
+                ><svg viewBox="0 0 60 40" aria-hidden="true">
+                  <rect width="60" height="40" fill="#012169" />
+                  <path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8" />
+                  <path d="M0 0l60 40M60 0L0 40" stroke="#C8102E" stroke-width="4" />
+                  <path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12" />
+                  <path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7" /></svg></span
+              ><span class="lang-label">EN</span
+              ><svg class="lang-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </button>
+            <div class="lang-menu" role="listbox" hidden>
+              <a class="lang-item" href="../speaker.html" data-set-lang="zh" role="option" aria-selected="false"
+                ><span class="flag"><img src="../assets/img/china.svg" alt="" aria-hidden="true" /></span
+                ><span>中文</span><span class="lang-check">✓</span></a
+              >
+              <a class="lang-item is-active" href="speaker.html" data-set-lang="en" role="option" aria-selected="true"
+                ><span class="flag"
+                  ><svg viewBox="0 0 60 40" aria-hidden="true">
+                    <rect width="60" height="40" fill="#012169" />
+                    <path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8" />
+                    <path d="M0 0l60 40M60 0L0 40" stroke="#C8102E" stroke-width="4" />
+                    <path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12" />
+                    <path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7" /></svg></span
+                ><span>English</span><span class="lang-check">✓</span></a
+              >
+            </div>
+          </div>
+          <button class="icon-btn" id="theme" data-theme-toggle type="button" aria-label="Toggle dark / light theme">
+            <svg
+              class="sun"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            </svg>
+            <svg
+              class="moon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="shell page-hero-grid">
+          <div>
+            <p class="eyebrow mono"><span class="dot" aria-hidden="true"></span>Speaker / Talks & Media</p>
+            <h1>Making complex<br /><em>things simple.</em></h1>
+            <p class="lead">
+              Embodied AI OS, DORA, robotics middleware, and open-source communities. For engineers, for communities,
+              and for people who don't write code.
+            </p>
+          </div>
+          <div class="page-meta">
+            <div><span>Focus</span><b>Embodied AI OS / DORA / Community</b></div>
+            <div><span>Languages</span><b>Chinese / English</b></div>
+            <div><span>Format</span><b>In person / Remote</b></div>
+          </div>
+        </div>
+      </section>
+      <section class="page-section">
+        <div class="page-wrap">
+          <div class="speaker-grid">
+            <div class="prose">
+              <p class="mono" style="color: var(--vermilion); margin: 0 0 10px">SPEAKER / BIO</p>
+              <h2>Ready-to-use bios</h2>
+              <div class="bio-list">
+                <div class="bio">
+                  <span class="mono">Short bio (~50 words)</span>
+                  <p>
+                    Leon Li (李扬) is a systems architect with 15 years in software, DORA Community Technical Lead, DORA
+                    R&amp;D engineer at the Tsinghua University OS Lab, founder of Huanguosoft and LoopFun, and creator
+                    of open-source Rust projects including gpujs, Mojing, and RustCV.
+                  </p>
+                </div>
+                <div class="bio">
+                  <span class="mono">Full bio (~110 words)</span>
+                  <p>
+                    Leon Li (李扬) is a systems architect focused on embodied AI operating systems and Rust
+                    infrastructure. With 15 years of software engineering experience from industrial apps to OS kernels,
+                    he serves as DORA (dora-rs) Community Technical Lead, conducts DORA OS porting at the Tsinghua
+                    University OS Lab, and founded Suzhou Huanguosoft Co., Ltd. and the LoopFun Embodied AI Community.
+                    He is also the creator of gpujs (a Rust + WebGPU 3D engine), Mojing, and RustCV, and contributes as
+                    a Huawei CANN Core Developer, M-Robots PMC member, OpenLoong Middleware SIG core member, and GSoC /
+                    OSPP mentor.
+                  </p>
+                </div>
+              </div>
+              <p class="mono" style="color: var(--muted); margin: 22px 0 10px">Talk topics</p>
+              <div class="build-tags">
+                <span class="build-tag">Embodied AI OS</span><span class="build-tag">DORA</span
+                ><span class="build-tag">Rust &amp; WebGPU</span><span class="build-tag">Open-source community</span>
+              </div>
+            </div>
+            <div class="prose">
+              <p class="mono" style="color: var(--vermilion); margin: 0 0 10px">SPEAKER / INFO</p>
+              <h2>For organizers</h2>
+              <p>
+                Copy either bio on the left directly for conference schedules or host introductions. Stage photos and
+                additional materials are available on request (timezone: UTC+8).
+              </p>
+              <p>
+                <a class="btn" href="contact.html">Invite for a talk / review <span aria-hidden="true">→</span></a>
+              </p>
+              <p>
+                <a class="btn-link" href="../assets/img/portrait-coscon-2025.webp" target="_blank" rel="noopener"
+                  >Download stage photo (WebP) <span aria-hidden="true">↗</span></a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page-section">
+        <div class="page-wrap">
+          <div class="section-head">
+            <h2>Sample talk topics.</h2>
+            <p>Tailored to the audience — from accessible keynotes to hands-on engineering workshops.</p>
+          </div>
+          <div class="topic-list">
+            <div class="topic">
+              <span>01</span>
+              <div>
+                <b>Let WALL-E Return to Earth: A Robot’s “Nervous System” in the AI Era</b>
+                <p>
+                  For keynotes, universities, and general audiences: how AI models actually connect to real robot
+                  hardware, and why systems software is the hidden bottleneck.
+                </p>
+              </div>
+            </div>
+            <div class="topic">
+              <span>02</span>
+              <div>
+                <b>What Does It Take to Make Robots Actually Run?</b>
+                <p>
+                  For industry panels, founders, and media interviews: beyond demo videos, the real engineering gaps
+                  between models, hardware, and reliable field deployment.
+                </p>
+              </div>
+            </div>
+            <div class="topic">
+              <span>03</span>
+              <div>
+                <b>From Code to Robot: Embodied AI in Practice with Rust and DORA</b>
+                <p>
+                  For developer conferences and workshops: zero-copy dataflow, low-latency messaging, multimodal
+                  pipelines, and real-robot integration.
+                </p>
+              </div>
+            </div>
+            <div class="topic">
+              <span>04</span>
+              <div>
+                <b>Robotics on the Domestic Stack: OpenHarmony, Ascend, and NearLink in Practice</b>
+                <p>
+                  For architects and corporate training: lessons from integrating domestic compute, OS kernels, NearLink
+                  AIEP wireless standards, and robotics middleware on real machines.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page-section">
+        <div class="page-wrap">
+          <div class="section-head">
+            <h2>Track record.</h2>
+            <p>2018—2026, 29 sessions: conferences, universities, communities, and media.</p>
+          </div>
+          <div class="page-grid-2">
+            <div class="prose">
+              <h3>Where it fits</h3>
+              <ul>
+                <li>Tech conferences / developer events: keynotes, panels, workshops.</li>
+                <li>University courses / bootcamps: robot OS, DORA, systems debugging.</li>
+                <li>Community co-building / open-source workshops: from first steps to real-robot integration.</li>
+                <li>
+                  Corporate training / technical review: architecture, real-time behavior, domestic-stack adaptation.
+                </li>
+              </ul>
+            </div>
+            <div class="prose">
+              <h3>Full record</h3>
+              <p>Organized by year, with the role, location, and write-up for each session.</p>
+              <p>
+                <a class="btn-link" href="activities.html">See the full record <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="page-section">
+        <div class="page-wrap">
+          <div class="page-grid-2">
+            <div class="prose">
+              <h3>On-site setup</h3>
+              <ul>
+                <li>Microphone (lavalier or handheld), projector / HDMI, and adapters.</li>
+                <li>Screen recording / video recording allowed.</li>
+                <li>Remote: Zoom / Google Meet, with a stable uplink (UTC+8).</li>
+              </ul>
+            </div>
+            <div class="prose">
+              <h3>Materials &amp; equipment</h3>
+              <p>
+                Headshots, past talk photos, and equipment needs. If you need a one-page PDF or the full kit, say so in
+                the form.
+              </p>
+              <p>
+                <a class="btn" href="contact.html">Invite for a talk / review <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="shell foot">
+        <div>© 2026 Leon Li (李扬)</div>
+        <div class="foot-links">
+          <a href="index.html">Home</a><a href="works.html">Works</a
+          ><a href="about.html">About</a><a href="experience.html">Experience</a
+          ><a href="activities.html">Activities</a><a href="build.html">Co-build</a><a href="speaker.html">Speaking</a><a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+    <script src="../assets/app.min.js?v=20261130a" defer></script>
+    <script>
+      var _hmt = _hmt || [];
+      (function () {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?8474aad00eba96e415ad6abdc6af0a54";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+      })();
+    </script>
+  </body>
+</html>

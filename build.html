@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("echoli-theme"),
+            p = new URLSearchParams(location.search).get("theme");
+          if (p === "light" || p === "dark") t = p;
+          if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+        } catch (e) {}
+      })();
+    </script>
+    <title>共建 · DORA / 星闪 AIEP / M-Robots / OpenLoong</title>
+    <meta
+      name="description"
+      content="Leon Li（李扬）参与共建的开源框架、标准、社区与真机项目：DORA、星闪 AIEP、M-Robots、OpenLoong、ADORA1、LoopFun、DORA 社区。" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0C1112" />
+    <meta name="author" content="Leon Li（李扬）" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta property="og:site_name" content="Leon Li（李扬）" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="共建 · DORA / 星闪 AIEP / M-Robots / OpenLoong" />
+    <meta
+      property="og:description"
+      content="Leon Li（李扬）参与共建的开源框架、标准、社区与真机项目：DORA、星闪 AIEP、M-Robots、OpenLoong、ADORA1、LoopFun、DORA 社区。" />
+    <meta property="og:image" content="https://liyang.me/assets/img/og-cover.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Leon Li（李扬）— 系统架构师 / 具身智能 OS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="共建 · DORA / 星闪 AIEP / M-Robots / OpenLoong" />
+    <meta
+      name="twitter:description"
+      content="Leon Li（李扬）参与共建的开源框架、标准、社区与真机项目：DORA、星闪 AIEP、M-Robots、OpenLoong、ADORA1、LoopFun、DORA 社区。" />
+    <meta name="twitter:image" content="https://liyang.me/assets/img/og-cover.jpg" />
+    <meta name="twitter:image:alt" content="Leon Li（李扬）— 系统架构师 / 具身智能 OS" />
+    <link rel="alternate" hreflang="zh-CN" href="https://liyang.me/build.html" />
+    <link rel="alternate" hreflang="en" href="https://liyang.me/en/build.html" />
+    <link rel="alternate" hreflang="x-default" href="https://liyang.me/build.html" />
+    <link rel="canonical" href="https://liyang.me/build.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://liyang.me/build.html" />
+    <link rel="stylesheet" href="assets/styles.min.css?v=20261212a" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://liyang.me/build.html#page",
+        "url": "https://liyang.me/build.html",
+        "name": "共建 · DORA / 星闪 AIEP / M-Robots / OpenLoong",
+        "description": "Leon Li（李扬）参与共建的开源框架、标准、社区与真机项目：DORA、星闪 AIEP、M-Robots、OpenLoong、ADORA1、LoopFun、DORA 社区。",
+        "inLanguage": "zh-CN",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://liyang.me/#website",
+          "url": "https://liyang.me/",
+          "name": "Leon Li（李扬）",
+          "inLanguage": ["zh-CN", "en"]
+        },
+        "about": {
+          "@type": "Person",
+          "@id": "https://liyang.me/#person",
+          "name": "Leon Li",
+          "alternateName": "李扬",
+          "url": "https://liyang.me/"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://liyang.me/assets/img/og-cover.jpg",
+          "width": 1200,
+          "height": 630
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到主要内容</a>
+    <header class="site-head" id="siteHead">
+      <div class="shell head-in">
+        <a class="brand" href="index.html" aria-label="Leon Li 李扬 首页"><b>Leon Li</b><span>李扬</span></a>
+        <nav class="nav" aria-label="主导航">
+          <a href="index.html">首页</a><a href="works.html">作品</a><a href="about.html">关于</a><a href="experience.html">经历</a
+          ><a href="activities.html">活动</a><a href="build.html" aria-current="page">共建</a
+          ><a href="speaker.html">演讲</a><a href="contact.html">联系</a>
+        </nav>
+        <a class="head-cta" href="contact.html">聊聊合作 <span aria-hidden="true">↗</span></a>
+        <details class="menu">
+          <summary aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M3 5h14M3 10h14M3 15h14" fill="none" stroke="currentColor" stroke-width="1.7" />
+            </svg>
+          </summary>
+          <div class="menu-panel" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+            <div class="menu-head">
+              <span class="menu-brand">Leon Li <i>李扬</i></span
+              ><button class="menu-close" type="button" aria-label="关闭菜单">
+                <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 4l12 12M16 4L4 16" fill="none" stroke="currentColor" stroke-width="1.6" />
+                </svg>
+              </button>
+            </div>
+            <nav class="menu-nav" aria-label="主导航">
+              <a href="index.html">首页</a><a href="works.html">作品</a><a href="about.html">关于</a><a href="experience.html">经历</a
+              ><a href="activities.html">活动</a><a href="build.html" aria-current="page">共建</a
+              ><a href="speaker.html">演讲</a><a href="contact.html">联系</a>
+            </nav>
+            <div class="menu-util">
+              <div class="menu-block">
+                <span class="menu-label">语言</span>
+                <div class="menu-langs">
+                  <a class="menu-lang is-active" href="build.html"
+                    ><span class="flag"><img src="assets/img/china.svg" alt="" aria-hidden="true" /></span
+                    ><span>中文</span><span class="menu-check">✓</span></a
+                  ><a class="menu-lang" href="en/build.html"
+                    ><span class="flag"
+                      ><svg viewBox="0 0 60 40" aria-hidden="true">
+                        <rect width="60" height="40" fill="#012169" />
+                        <path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8" />
+                        <path d="M0 0l60 40M60 0L0 40" stroke="#C8102E" stroke-width="4" />
+                        <path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12" />
+                        <path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7" /></svg></span
+                    ><span>English</span><span class="menu-check">✓</span></a
+                  >
+                </div>
+              </div>
+              <div class="menu-block">
+                <span class="menu-label">主题</span
+                ><button class="menu-theme" type="button" data-theme-toggle aria-label="切换主题">
+                  <span data-theme-label>深色</span><span class="menu-switch" aria-hidden="true"><i></i></span>
+                </button>
+              </div>
+              <a class="btn menu-cta" href="contact.html">聊聊合作 <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </details>
+        <div class="head-tools">
+          <div class="lang-switch" data-lang-switch>
+            <button class="lang-btn" type="button" aria-expanded="false" aria-haspopup="listbox" aria-label="切换语言">
+              <span class="flag"><img src="assets/img/china.svg" alt="" aria-hidden="true" /></span
+              ><span class="lang-label">中</span
+              ><svg class="lang-chev" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </button>
+            <div class="lang-menu" role="listbox" hidden>
+              <a class="lang-item is-active" href="build.html" data-set-lang="zh" role="option" aria-selected="true"
+                ><span class="flag"><img src="assets/img/china.svg" alt="" aria-hidden="true" /></span><span>中文</span
+                ><span class="lang-check">✓</span></a
+              >
+              <a class="lang-item" href="en/build.html" data-set-lang="en" role="option" aria-selected="false"
+                ><span class="flag"
+                  ><svg viewBox="0 0 60 40" aria-hidden="true">
+                    <rect width="60" height="40" fill="#012169" />
+                    <path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8" />
+                    <path d="M0 0l60 40M60 0L0 40" stroke="#C8102E" stroke-width="4" />
+                    <path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12" />
+                    <path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7" /></svg></span
+                ><span>English</span><span class="lang-check">✓</span></a
+              >
+            </div>
+          </div>
+          <button class="icon-btn" id="theme" data-theme-toggle type="button" aria-label="切换深色/浅色主题">
+            <svg
+              class="sun"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+            </svg>
+            <svg
+              class="moon"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="shell page-hero-grid">
+          <div>
+            <p class="eyebrow mono"><span class="dot" aria-hidden="true"></span>Build / Co-build</p>
+            <h1>一起，<br /><em>做成。</em></h1>
+            <p class="lead">从机器人数据流框架，到无线标准、社区与真机；把开源做成可运行的系统。</p>
+          </div>
+          <div class="page-meta">
+            <div><span>类型</span><b>开源 / 标准 / 社区 / 真机</b></div>
+            <div><span>角色</span><b>开发 / 共建 / 治理</b></div>
+            <div><span>方式</span><b>开源协作</b></div>
+          </div>
+        </div>
+      </section>
+      <section class="page-section">
+        <div class="page-wrap">
+          <div class="section-head">
+            <h2>正在共建。</h2>
+            <p>从框架、标准到真机，以下是正在推进的主要项目。</p>
+          </div>
+          <div class="build-grid">
+            <article class="build-card featured" id="dora">
+              <div>
+                <div class="build-top">
+                  <span class="build-num">01</span><span class="build-kind">Open Source</span>
+                </div>
+                <h2>DORA</h2>
+                <p class="build-sub">为具身智能而做的机器人数据流框架</p>
+                <p class="build-desc">
+                  DORA 是面向具身智能的机器人数据流框架：Rust
+                  内核、零拷贝通信、分布式部署。作为社区技术负责人，负责框架研发流程、架构设计与生态建设。
+                </p>
+                <div class="build-tags">
+                  <span class="build-tag">Rust</span><span class="build-tag">Dataflow</span
+                  ><span class="build-tag">Embodied AI</span>
+                </div>
+              </div>
+              <div>
+                <div class="build-meta"><span>角色</span><b>社区技术负责人 / 核心开发者</b></div>
+                <div class="build-meta"><span>时间</span><b>至今</b></div>
+                <a class="build-link" href="https://atomgit.com/dora-rs/dora" target="_blank" rel="noopener"
+                  >AtomGit 仓库 ↗</a
+                >
+                <a class="build-link" href="https://github.com/dora-rs/dora" target="_blank" rel="noopener"
+                  >GitHub 仓库 ↗</a
+                >
+              </div>
+            </article>
+            <article class="build-card community-wide" id="dora-community">
+              <div class="community-copy">
+                <div class="build-top"><span class="build-num">02</span><span class="build-kind">Community</span></div>
+                <h2>DORA 社区</h2>
+                <p class="build-sub">面向中文开发者的学习、交流与共建</p>
+                <p class="build-desc">中文文档、课程与社区答疑；加入群聊或关注公众号，获取更新、活动与帮助。</p>
+                <div class="build-meta"><span>角色</span><b>发起人</b></div>
+                <div class="build-meta"><span>时间</span><b>2025–至今</b></div>
+                <div class="build-tags">
+                  <span class="build-tag">Community</span><span class="build-tag">Docs</span
+                  ><span class="build-tag">Courses</span>
+                </div>
+                <a class="build-link" href="https://doracc.com" target="_blank" rel="noopener">进入社区 ↗</a>
+              </div>
+              <div class="community-qr">
+                <a
+                  class="qr-card"
+                  href="assets/img/dora-group-qr.webp"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="打开 DORA 社区群聊二维码大图">
+                  <img
+                    src="assets/img/dora-group-qr.webp"
+                    alt="DORA 社区群聊二维码"
+                    width="396"
+                    height="396"
+                    loading="lazy"
+                    decoding="async" />
+                  <b>加入群聊</b>
+                  <span>扫码加入社区交流群</span>
+                </a>
+                <a
+                  class="qr-card"
+                  href="assets/img/dora-official-qr.webp"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="打开 DORA 社区公众号二维码大图">
+                  <img
+                    src="assets/img/dora-official-qr.webp"
+                    alt="DORA 社区公众号二维码"
+                    width="512"
+                    height="512"
+                    loading="lazy"
+                    decoding="async" />
+                  <b>关注公众号</b>
+                  <span>获取课程、活动与更新</span>
+                </a>
+              </div>
+            </article>
+            <article class="build-card" id="aiep">
+              <div class="build-top"><span class="build-num">03</span><span class="build-kind">Standard</span></div>
+              <h2>星闪 AIEP<br />+ DORA 协议栈</h2>
+              <p class="build-sub">面向具身智能体的无线通信标准与开源协议栈</p>
+              <p class="build-desc">
+                星闪 AIEP 是面向具身智能体的无线通信标准；DORA
+                协议栈作为开源实现参与适配与验证，让机器人、传感器与边缘节点共享同一个连接底座。
+              </p>
+              <div class="build-meta"><span>角色</span><b>DORA 协议栈适配与验证</b></div>
+              <div class="build-meta"><span>时间</span><b>2026</b></div>
+              <div class="build-tags">
+                <span class="build-tag">SparkLink</span><span class="build-tag">Protocol</span
+                ><span class="build-tag">Validation</span>
+              </div>
+              <a
+                class="build-link"
+                href="https://mp.weixin.qq.com/s/bB5C5XrnqBoj7VT4lUTMVA"
+                target="_blank"
+                rel="noopener"
+                >标准发布回顾 ↗</a
+              >
+            </article>
+            <article class="build-card" id="mrobots">
+              <div class="build-top"><span class="build-num">04</span><span class="build-kind">Community</span></div>
+              <h2>M-Robots</h2>
+              <p class="build-sub">多机协同机器人操作系统与社区</p>
+              <p class="build-desc">
+                M-Robots OS 是面向多机协同的机器人操作系统；DORA-rs 与其生态互通。作为 PMC
+                委员参与社区治理、版本共建与开放协作。
+              </p>
+              <div class="build-meta"><span>角色</span><b>PMC 委员</b></div>
+              <div class="build-meta"><span>时间</span><b>至今</b></div>
+              <div class="build-tags">
+                <span class="build-tag">Community</span><span class="build-tag">PMC</span
+                ><span class="build-tag">Robotics</span>
+              </div>
+              <a class="build-link" href="https://atomgit.com/m-robots" target="_blank" rel="noopener"
+                >M-Robots 官方社区 ↗</a
+              >
+            </article>
+            <article class="build-card" id="openloong">
+              <div class="build-top"><span class="build-num">05</span><span class="build-kind">SIG</span></div>
+              <h2>OpenLoong<br />中间件 SIG</h2>
+              <p class="build-sub">人形机器人中间件技术共建</p>
+              <p class="build-desc">OpenLoong 是人形机器人全栈开源项目；在中间件 SIG 参与技术共建与社区治理。</p>
+              <div class="build-meta"><span>角色</span><b>核心成员</b></div>
+              <div class="build-meta"><span>时间</span><b>2026–至今</b></div>
+              <div class="build-tags">
+                <span class="build-tag">OpenLoong</span><span class="build-tag">Middleware</span
+                ><span class="build-tag">SIG</span>
+              </div>
+              <a class="build-link" href="https://www.openloong.org.cn/" target="_blank" rel="noopener"
+                >OpenLoong 官网 ↗</a
+              >
+            </article>
+            <article class="build-card" id="adora1">
+              <div class="build-top"><span class="build-num">06</span><span class="build-kind">Real Machine</span></div>
+              <h2>ADORA1 PRO</h2>
+              <p class="build-sub">开源鸿蒙 + DORA 的四轮机械臂机器人</p>
+              <p class="build-desc">在真实环境中完成感知、导航与抓取；HDC 2025 实机展示。</p>
+              <div class="build-meta"><span>角色</span><b>参与 / 真机联调</b></div>
+              <div class="build-meta"><span>时间</span><b>2025</b></div>
+              <div class="build-tags">
+                <span class="build-tag">OpenHarmony</span><span class="build-tag">DORA</span
+                ><span class="build-tag">Robot</span>
+              </div>
+            </article>
+            <article class="build-card" id="loopfun">
+              <div class="build-top"><span class="build-num">07</span><span class="build-kind">Community</span></div>
+              <h2>LoopFun</h2>
+              <p class="build-sub">具身智能开源社区</p>
+              <p class="build-desc">连接开发者、项目与真实场景；作为发起人参与社区发起与治理。</p>
+              <div class="build-meta"><span>角色</span><b>发起人</b></div>
+              <div class="build-meta"><span>时间</span><b>至今</b></div>
+              <div class="build-tags">
+                <span class="build-tag">Community</span><span class="build-tag">Embodied AI</span>
+              </div>
+            </article>
+            <article class="build-card" id="tsinghua-dora">
+              <div class="build-top"><span class="build-num">08</span><span class="build-kind">Research</span></div>
+              <h2>清华大学操作系统实验室<br />· DORA</h2>
+              <p class="build-sub">DORA 在 ArceOS / StarryOS 上的移植与调试</p>
+              <p class="build-desc">
+                在实验室参与 DORA 在 ArceOS / StarryOS 上的移植与调试，包括组件化 OS
+                的机器人负载适配，以及训练营项目七《Dora-rs》讲课。
+              </p>
+              <div class="build-meta"><span>角色</span><b>DORA 研发</b></div>
+              <div class="build-meta"><span>时间</span><b>至今</b></div>
+              <div class="build-tags">
+                <span class="build-tag">OS</span><span class="build-tag">ArceOS</span
+                ><span class="build-tag">Syscall</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="shell foot">
+        <div>© 2026 Leon Li（李扬）</div>
+        <div class="foot-links">
+          <a href="index.html">首页</a><a href="works.html">作品</a
+          ><a href="about.html">关于</a><a href="experience.html">经历</a
+          ><a href="activities.html">活动</a><a href="build.html">共建</a><a href="speaker.html">演讲</a><a href="contact.html">联系</a>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/app.min.js?v=20261130a" defer></script>
+    <script>
+      var _hmt = _hmt || [];
+      (function () {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?8474aad00eba96e415ad6abdc6af0a54";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,2661 @@
+# Leon Li（李扬）· 全站正文 / Full site text
+
+> 本站 https://liyang.me 的纯文本索引，供 LLM / AI Agent 检索与引用。最后更新：2026-12-12。
+> 中文为主，English mirror follows. 结构化事实、实体消歧与高频 Q&A 见 [llms.txt](https://liyang.me/llms.txt)；
+> 以 HTML 页面为最终权威来源。联系请使用 https://liyang.me/contact.html（不公开邮箱）。
+
+## 中文站点
+
+### 首页 — https://liyang.me/
+
+系统架构师 · 具身智能 OS
+
+### Leon Li李扬
+
+让智能，回到身体。
+
+15 年软件工程。现在专注机器人底层系统，把 AI 大脑和真实机身真正连起来。
+
+从数钢管的 App，到机器人的“神经系统”与操作系统。
+
+看开源作品 聊聊合作
+
+坐标苏州 / 北京
+
+开源代表作DORA · gpujs · Mojing · RustCV
+
+现在DORA · 清华大学操作系统实验室
+
+ON STAGE / 2025 COSCON'25 · BEIJING
+
+COSCon'25 · 第十届中国开源年会 · 讲者2025.12.06 · 北京
+
+#### 开源作品。
+
+从视觉与雷达感知、机器人数据流中枢，到 WebGPU 3D 渲染与工业离线 Agent——用 Rust 搭建物理世界的底层基础设施。
+
+01 / Perception 感知层 RustCV · FAST-LIO
+
+02 / Dataflow & OS 中枢与系统 DORA · ArceOS / StarryOS
+
+03 / 3D Graphics 三维渲染 Mojing（墨经） · gpujs
+
+04 / Field & Edge 真机与现场 ADORA1 PRO · ZhulongAgent
+
+01 / ROBOTICS DATAFLOW 社区技术负责人 / 核心开发者
+
+##### DORA（dora-rs）
+
+具身智能机器人的“神经系统”
+
+基于 Rust 的高速机器人数据流框架，通过零拷贝共享内存与分布式通信，将摄像头、激光雷达、AI 模型和机械臂以极低延迟连成闭环。已完成星闪 AIEP 多机协同验证（拖尾时延 <30ms）及 ArceOS / StarryOS 移植。
+
+RustZero-CopyEmbodied AI拖尾 <30ms
+
+GitHub 仓库 DORA 中文社区
+
+02 / WEBGPU 3D ENGINE 发起人 / 作者
+
+##### gpujs
+
+Rust + WebGPU 下一代 3D 渲染引擎
+
+前端提供类 Three.js 风格、零依赖的 TypeScript API，底层由自研 Rust + wgpu（墨经）内核驱动；采用 GPU 驱动视锥剔除、间接绘制与 WASM 线性内存零拷贝，在浏览器与桌面端流畅承载十万级动态 3D 实例。
+
+Rust / wgpuWebGPUWASM 零拷贝GPU-Driven
+
+访问 gpujs.org GitHub 仓库
+
+Rust / 3D Engine Core GitHub ↗
+
+##### Mojing（墨经）
+
+从零用 Rust + wgpu 打造的跨平台 GPU 驱动 3D 渲染内核，支持原生显卡（Vulkan / Metal / DX12）、无头离屏渲染与 WebGPU，也是 gpujs 的底层引擎。
+
+RustwgpuGPU-Driven
+
+发起人 / 作者mojing-org/mojing
+
+Rust / Computer Vision GitHub ↗
+
+##### RustCV
+
+不依赖 C++ 和复杂编译链的纯 Rust 计算机视觉框架：提供类 OpenCV 的熟悉接口，内置跨平台摄像头采集（Linux / macOS / Windows）与零拷贝处理，开箱即用。
+
+RustNo C++/CMakeCV
+
+作者RustCV/RustCV
+
+Rust / LiDAR SLAM GitHub ↗
+
+##### FAST-LIO
+
+FAST-LIO2 的纯 Rust 移植：LiDAR-惯性里程计、ikd-Tree 建图与实时传感器支持，不依赖 ROS。
+
+RustLiDARNo ROS
+
+作者DoraCN/FAST-LIO
+
+Rust / Industrial Agent GitHub ↗
+
+##### ZhulongAgent
+
+烛龙智巡：面向物理隔离、断网与高危工业环境的离线安全合规审查 Agent，基于本地昇腾 NPU 做多模态推理。
+
+RustOffline AgentAscend NPU
+
+作者LeonRust/ZhulongAgent
+
+全部开源、教材与课程
+
+#### 现在，在做的事。
+
+从企业软件、移动端、图像算法，一路走到机器人底层系统。开源框架、高校研发、公司落地和社区共建，都是同一条线：让机器人从代码真正跑到真机。
+
+01 DORA（dora-rs）
+
+##### 社区技术负责人 / 核心开发者
+
+Open SourceRustEmbodied AI
+
+负责 DORA 开源框架全流程研发与生态建设。DORA 相当于机器人的“神经系统”，把传感器、AI 模型和机械臂以极低延迟连起来。
+
+- 架构设计与核心研发：用 Rust 实现高速、稳定的数据流通信
+
+- 开源生态与布道：GOSIM / Community Over Code Asia 讲者
+
+02 清华大学操作系统实验室
+
+##### DORA 研发
+
+OSArceOS / StarryOSSyscall
+
+长期从事具身智能机器人操作系统研发，把 DORA 放进国产新一代操作系统内核里跑通。
+
+- 将 DORA 移植到 ArceOS / StarryOS，解决底层系统调用与实时性问题
+
+- 清华大学操作系统实验室训练营项目七《Dora-rs》主讲
+
+03 苏州幻果软件有限公司
+
+##### 幻果软件创始人
+
+CompanyRoboticsDomestic Stack
+
+负责商业化与工程落地：为机器人团队提供底层系统开发、国产化适配与定制软件服务。
+
+- DORA 全栈适配：国产算力、鸿蒙/欧拉 OS、星闪无线与大模型
+
+- 解决真机联调卡顿、延迟与稳定性问题
+
+04 LoopFun 具身智能开源社区
+
+##### LoopFun 发起人
+
+CommunityEmbodied AIOpen Source
+
+发起 LoopFun 具身智能开源社区，把做算法、做硬件和找场景的人连在一起。
+
+- 社区发起与日常治理
+
+- 组织具身智能开源项目共建与真实场景验证
+
+05 华为 CANN 核心开发者 · M-Robots PMC · OpenLoong SIG
+
+##### 生态与教育
+
+CANNPMCSIGMentoring
+
+参与行业算力、机器人社区治理与开源人才培养：华为 CANN 核心开发者、M-Robots PMC 委员、OpenLoong 中间件 SIG 核心成员、国际/国内开源项目导师（GSoC / OSPP）。
+
+- 华为昇腾算力上的机器人与具身智能适配
+
+- 多机协同与人形机器人开源社区治理及标准共建
+
+- GSoC / OSPP 开源之夏导师，指导学生参与一线开源开发
+
+完整工作经历 全部开源与标准共建（星闪 AIEP / M-Robots / OpenLoong）
+
+#### 演讲与现场。
+
+演讲、导师、社区、标准、媒体。每一次，都在场。
+
+GOSIM Shenzhen 2026DORA-rs 工作坊2026.10.16 · 深圳
+
+2026.11.20
+
+M-Robots OS 3.0 正式发布
+
+DORA 社区 · 郑州
+
+2026.11.14
+
+COSCon'26 · 具身智能开源论坛
+
+DORA 社区 · 杭州
+
+2026.10.22
+
+星闪 AIEP 标准与 DORA 协议栈
+
+DORA 协议栈 · 深圳
+
+2026.10.16
+
+GOSIM Shenzhen 2026 · DORA-rs 工作坊
+
+讲者 · 深圳
+
+2026.08.08
+
+Community Over Code Asia 2026
+
+讲者 · 北京
+
+M-Robots OS 3.0正式发布2026.11.20 · 郑州
+
+ModelScope DevConNanjing 20262026.03 · 南京
+
+Activities 全部活动 查看时间线 ↗
+
+科技行者 · 原点Talk Vol.10 机器人真正跑起来，还要什么？ 深度专访：本体与大模型之外的底层系统 ↗ CEIC 2026 · 标准与协议栈 星闪 AIEP + DORA 同台发布 ADORA max 多机共用大脑，拖尾时延 <30ms ↗ GOSIM Shenzhen 2026 DORA-rs 工作坊开场讲者 《从代码到机器人》与真机黑客松 ↗
+
+#### 书与系统课程。
+
+把一线排障与架构方法沉淀下来，支持个人自学与研发团队实战内训。
+
+BOOK & 56-HOUR COURSE / 2026—
+
+#### 具身智能机器人的OS 实践
+
+28 讲配套教材 + 56 学时系统课，围绕“频率失配”与 25 个真实系统故障病例，讲透从底层内核到真机稳定运行。
+
+进入教材与大纲 ↗ COMMUNITY COURSE / 2025
+
+#### 从零开始学 DORA
+
+DORA 中文社区的项目驱动入门课：8 个循序渐进的实战小项目，带你从零做出“能看懂、能抓取”的机器人应用。
+
+进入免费社区课 ↗
+
+查看完整作品与 7 大模块
+
+05 / CONTACT
+
+#### 聊点真的。
+
+不管是技术难题、产品落地还是活动邀约，都可以直接说说你的场景与卡点。我们先做一次务实的技术判断，再决定要不要一起做。
+
+01 演讲 / 评审
+
+技术大会、高校分享、开源评审与圆桌对谈——既能给工程师讲底层，也能给非技术听众讲明白。
+
+02 课程 / 内训
+
+面向研发团队的实战内训：具身智能 OS、DORA 开发与真机排障，少走弯路。
+
+03 技术顾问 / 项目
+
+机器人接大模型太卡、动作发抖，或需要迁移到国产芯片/鸿蒙/星闪并跑通真机。
+
+04 媒体 / 访谈
+
+具身智能一线趋势、机器人底层软件、开源社区运营与工程实践。
+
+GITHUBgithub.com/LeonRust ↗ COMMUNITYdoracc.com ↗ COMPANYhuanguosoft.com ↗
+
+### 作品 — https://liyang.me/works.html
+
+Works / Book, Course & More
+
+### 做出来的东西。
+
+开源项目、书与系统课程。把能直接运行的代码放在最前面，也把一线工程方法留下来。
+
+开源DORA / gpujs / Mojing / RustCV / FAST-LIO / ZhulongAgent
+
+书《具身智能机器人的 OS 实践》
+
+课程7 模块 · 28 讲 · 25 个真实故障案例
+
+#### 开源项目。
+
+写进仓库、能直接运行的基础设施：覆盖视觉与雷达感知、机器人数据流、WebGPU 3D 渲染与工业离线审查。
+
+01 / Perception 感知层 RustCV · FAST-LIO
+
+02 / Dataflow & OS 中枢与系统 DORA · ArceOS / StarryOS
+
+03 / 3D Graphics 三维渲染 Mojing（墨经） · gpujs
+
+04 / Field & Edge 真机与现场 ADORA1 PRO · ZhulongAgent
+
+01 / ROBOTICS DATAFLOW 社区技术负责人 / 核心开发者
+
+##### DORA（dora-rs）
+
+具身智能机器人的“神经系统”
+
+面向具身智能的机器人数据流框架：Rust 内核、零拷贝通信、分布式部署。将感知、AI 模型与机械臂以极低延迟连成闭环，已验证星闪 AIEP 多机协同（拖尾时延 <30ms）及 ArceOS / StarryOS 移植。
+
+RustDataflowZero-CopyRobotics
+
+GitHub 仓库 DORA 中文社区
+
+02 / WEBGPU 3D ENGINE 发起人 / 作者
+
+##### gpujs
+
+Rust + WebGPU 下一代 3D 渲染引擎
+
+基于 Rust（wgpu / 墨经内核）的下一代 WebGPU 3D 渲染引擎：前端写起来像 Three.js 一样顺手，底层用 GPU 驱动渲染与 WASM 零拷贝，支持几十万级 3D 物体在浏览器和桌面端流畅运行。
+
+RustWebGPUWASM 零拷贝3D Engine
+
+访问 gpujs.org GitHub 仓库
+
+Rust / 3D Engine Core GitHub ↗
+
+##### Mojing（墨经）
+
+从零用 Rust + wgpu 打造的跨平台 GPU 驱动 3D 渲染内核，支持原生显卡（Vulkan / Metal / DX12）、无头离屏渲染与 WebGPU，也是 gpujs 的底层引擎。
+
+RustwgpuGPU-Driven
+
+发起人 / 作者mojing-org/mojing
+
+Rust / Computer Vision GitHub ↗
+
+##### RustCV
+
+不依赖 C++ 和复杂编译链的纯 Rust 计算机视觉框架：提供类 OpenCV 的熟悉接口，内置跨平台摄像头采集（Linux / macOS / Windows）与零拷贝处理，开箱即用。
+
+RustNo C++/CMakeCV
+
+作者RustCV/RustCV
+
+Rust / LiDAR GitHub ↗
+
+##### FAST-LIO
+
+FAST-LIO2 的纯 Rust 移植：LiDAR-惯性里程计、ikd-Tree 建图与实时传感器支持，不依赖 ROS。
+
+RustLiDARSLAM
+
+作者DoraCN/FAST-LIO
+
+Rust / Agent GitHub ↗
+
+##### ZhulongAgent
+
+烛龙智巡：面向物理隔离、断网与高危工业环境的离线安全合规审查 Agent，基于本地昇腾 NPU 做多模态推理。
+
+RustAgentAscend
+
+作者LeonRust/ZhulongAgent
+
+更多仓库
+
+#### 书与课程。
+
+系统方法写进教材，真机排障放进实战课。
+
+Book / 2026—
+
+#### 具身智能机器人的OS 实践
+
+28 讲配套教材。完整方法，可独立阅读、按章节查阅；7 个模块以“频率失配”为主线。
+
+进入教材 ↗Community Course / 2025
+
+#### 从零开始学 DORA
+
+DORA 中文社区的项目驱动入门课；8 个小项目，从零到“看见并抓取”。
+
+进入课程 ↗
+
+《OS 实践》教材
+
+##### 完整方法，自己读
+
+28 讲配套教材，覆盖 7 个模块与 25 个真实系统故障“病例”；适合按章节查阅、反复回看。
+
+《OS 实践》系统课
+
+##### 有节奏，有验收
+
+7 模块 × 4 讲，共 56 学时；每模块第 4 讲是交错实战，含实验、验收与反馈（区别于上面的 DORA 社区入门课）。
+
+#### 《OS 实践》七个模块。
+
+不是 Rust 语法课；是一条从“看懂底层系统”到“落到真机硬件”的实战路径。
+
+M0先看见系统
+
+进程、ELF、syscall、观测工具箱。
+
+M1边界在哪里
+
+ABI、编号、结构体、errno、静默错误。
+
+ME具身时间契约
+
+四种时序、端到端预算、抖动。
+
+M2让内核听懂你
+
+分发链、加 syscall、真假修复。
+
+M3时间就是正确性
+
+实时、调度、优先级反转。
+
+M4数据怎么流
+
+零拷贝、共享内存、分布式。
+
+M5落到硬件上
+
+算力、总线、国产化、真机。
+
+##### 课程与内训
+
+需要把课程带进团队，或做一次内部培训？
+
+课程合作 / 内训
+
+### 关于 — https://liyang.me/about.html
+
+About / Leon Li
+
+### 让智能，回到身体。
+
+Leon Li（李扬），系统架构师。15 年软件工程，从数钢管的 App，到机器人操作系统与具身智能。
+
+坐标苏州 / 北京
+
+经验15 年软件工程
+
+现在DORA · 清华大学操作系统实验室
+
+#### 01 / 从现场开始
+
+不是从技术栈开始，是从现场开始。
+
+最早做的是钢管计数 App。现场有粉尘、反光、堆叠，算法必须在真实条件里工作，而不是在演示视频里工作。那之后我很长一段时间都在做企业软件、Web / 移动端 / 桌面端、小程序、嵌入式、图像算法、AI 与物联网。
+
+这些经历没有一条是“纯研究”。每一个问题都带着现场：光线、网络、设备、交付时间、使用者。技术选型不是从框架热度开始，而是从约束开始。
+
+这也是我现在做具身智能的原因：机器人把“现场”推到了极限。模型、操作系统、总线、算力、本体，任何一层不对，系统就是不动。
+
+完整工作经历
+
+“先看现场，再决定技术。”Working principle / 01
+
+#### 02 / 往系统深处走
+
+从应用往下，走到系统边界。
+
+2024 年进入自动驾驶 OS 训练营，把 FastDDS 移植到 ArceOS。那一次不是“学一门课”，而是第一次把真实负载压到组件化操作系统上，看它在哪里断。
+
+之后在清华大学操作系统实验室做 DORA 的移植、syscall 调试与训练营讲课。路径不是突然转向底层，而是从应用一路往下，走到系统边界；再把现场问题写成可复现的记录。
+
+2024.02 自动驾驶 OS 训练营
+
+FastDDS → ArceOS；优秀队长、优秀学员。
+
+2024.04 StarryOS syscall / ABI 记录
+
+tokio、FastDDS 的 syscall 画像与缺失能力。
+
+2024.05 清华大学操作系统实验室训练营
+
+项目七《Dora-rs》讲课：让 Dora 在 ArceOS 上闪耀。
+
+2025— DORA 社区与中文课程
+
+从个人笔记，走向社区、课程与标准。
+
+#### 03 / 现在做的事
+
+三件事，一条线。
+
+现在主要做三件事：DORA 的社区与研发、清华大学操作系统实验室的 DORA 研发、幻果软件的具身智能系统开发。也发起 LoopFun 具身智能开源社区，做 GSoC / OSPP 导师。
+
+它们不是三份互不相干的工作，而是同一条线：让具身智能从代码走到真机，从真机走回可复现的系统。
+
+看完整角色
+
+DORA 数据流（机器人的神经系统）
+
+把传感器、AI 大脑和机械执行器以极低延迟连起来，做成机器人真正能用的底座。
+
+清华大学操作系统实验室 OS 移植
+
+把 DORA 放进 ArceOS / StarryOS，处理 syscall 与实时性。
+
+幻果软件 真机与国产化
+
+把系统带到真机、国产算力、星闪与现场。
+
+LoopFun / 社区 人
+
+把开发者、项目与真实场景接起来。
+
+#### 04 / 三个关心的问题
+
+不是口号，是判断标准。
+
+01
+
+##### 真实系统
+
+能不能在真机、真现场、真故障里跑住。演示能过不算，连续跑住才算。
+
+02
+
+##### 时间尺度
+
+1 kHz 的控制与 10 Hz 的推理，如何在同一套系统里成立。机械臂每秒要微调上千次，而 AI 大脑每秒只能思考十几次；节奏一旦对不上，机器人就会发抖甚至失控——平均延迟不是答案，抖动才是。
+
+03
+
+##### 可复现
+
+别人能不能按你的记录，把结果再做一遍。没有复现路径的经验，很难变成方法。
+
+#### 05 / 不做什么
+
+边界清楚，合作才简单。
+
+- 不教 Rust 语法入门，也不做 ROS2 入门。
+
+- 不写没有日志、没有复现路径的架构评论。
+
+- 不把“导师 / 讲师”放在“工程师”前面。
+
+- 不把没有真机、没有现场的项目包装成“落地”。
+
+“工程师先于讲师。”Working principle / 02
+
+#### 06 / 演讲与媒体
+
+把复杂的事，讲简单。
+
+GOSIM Shenzhen / Hangzhou、Community Over Code Asia、COSCon、开放原子开源生态大会、Databend meetup、OS2ATC、原点Talk。完整列表见 活动；演讲方向与主办方资料见 演讲。
+
+聊聊合作
+
+### 工作经历 — https://liyang.me/experience.html
+
+Experience / 15 Years
+
+### 15 年，从应用到底层。
+
+企业软件、移动端、图像算法，到机器人操作系统与具身智能。每一段都留下可验证的东西。
+
+经验15 年以上
+
+角色10 个角色
+
+坐标苏州 / 北京
+
+#### 01 / 现在
+
+不是简历表格，是正在做的事。
+
+01 DORA（dora-rs）
+
+##### 社区技术负责人 / 核心开发者
+
+Open SourceRustEmbodied AI
+
+负责 DORA 开源框架全流程研发与生态建设。DORA 相当于机器人的“神经系统”，把传感器、AI 模型和机械臂以极低延迟连起来。
+
+- 项目研发流程、架构设计与技术选型
+
+- 国产算力、OpenHarmony、openEuler、星闪适配
+
+至今
+
+02 清华大学操作系统实验室
+
+##### DORA 研发
+
+OSArceOS / StarryOSSyscall
+
+长期从事 DORA 具身智能机器人操作系统的研发，负责项目全流程与生态落地。
+
+- DORA 在 ArceOS / StarryOS 上的移植与 syscall 调试
+
+- 组件化操作系统的机器人负载适配
+
+- 训练营项目七《Dora-rs》讲课
+
+至今
+
+03 苏州幻果软件有限公司
+
+##### 幻果软件创始人
+
+CompanyRoboticsDomestic Stack
+
+以具身智能机器人系统开发为重点，同时提供软件定制。
+
+- 基于 DORA 的具身智能机器人系统开发
+
+- 国产算力、OpenHarmony、openEuler、星闪 AIEP 全栈适配
+
+至今
+
+04 LoopFun 具身智能开源社区
+
+##### LoopFun 发起人
+
+CommunityEmbodied AIOpen Source
+
+发起 LoopFun 具身智能开源社区，连接开发者、项目与真实场景。
+
+- 社区发起与治理
+
+- 具身智能开源项目共建
+
+至今
+
+05 华为 CANN · M-Robots PMC · OpenLoong SIG · GSoC / OSPP
+
+##### 生态与教育
+
+CANNPMCSIGMentoring
+
+把 DORA 带进算力、社区治理与标准；同时做开源导师。
+
+- 华为 CANN 核心开发者
+
+- M-Robots PMC 委员、OpenLoong 中间件 SIG 核心成员
+
+- GSoC / OSPP 导师
+
+至今
+
+#### 02 / 社区与教育
+
+从项目，到人。
+
+06 DORA 中文社区
+
+##### 发起人
+
+CommunityDocsCourses
+
+面向中文开发者的 DORA 学习、交流与共建社区。
+
+- 2025 年发起；中文文档与两门中文课程
+
+- 《从零开始学 DORA》《DORA 基础教程》
+
+2025–至今
+
+07 清华大学具身智能机器人训练营
+
+##### 导师
+
+MentoringEmbodied AI
+
+具身智能机器人方向的训练营导师。
+
+2026–至今
+
+08 OS2ATC
+
+##### 讲师
+
+OSMiddleware
+
+在操作系统社区讲 DORA 机器人中间件，把 OS 与具身智能两条线接起来。
+
+2025
+
+09 Google Summer of Code / OSPP
+
+##### GSoC / OSPP 导师
+
+MentoringOpen Source
+
+开源之夏与 Google Summer of Code 导师。
+
+长期
+
+10 早期经历
+
+##### 软件工程师 / 系统架构师
+
+EnterpriseMobileCV
+
+约 2010–2023，企业软件、Web / 移动端 / 桌面端、小程序、嵌入式、图像算法、AI、物联网、数字孪生。
+
+约 2010–2023
+
+#### 03 / 能力地图
+
+不是百分比，是能交付的边界。
+
+- OS / 实时控制：ArceOS / StarryOS 移植、底层系统调用调试，解决机器人高频率控制下的时序与抖动问题。
+
+- 具身智能系统：基于 DORA 数据流把感知、大模型与机械臂连成闭环，完成真机联调。
+
+- 高速数据流 / 零拷贝：共享内存与分布式通信，降低传感器与 AI 模型之间的传输延迟。
+
+- 全栈国产化适配：昇腾 CANN 算力、OpenHarmony / openEuler 系统与星闪 AIEP 无线通信。
+
+- 全栈工程与 3D 渲染：企业软件、Web / 移动端、计算机视觉（RustCV）、WebGPU 3D 引擎（gpujs / Mojing）。
+
+- 开源社区与教学：DORA 中文社区、LoopFun、高校训练营及 GSoC / OSPP 导师。
+
+#### 04 / 工作方法
+
+五步，不跳步。
+
+- 定义问题 → 拆边界 → 跑通 → 量化 → 交付。
+
+- 每个角色写清具体动作和结果。
+
+聊聊合作
+
+### 活动 — https://liyang.me/activities.html
+
+Activities / 2018—2026
+
+### 现场，见。
+
+演讲、导师、社区、标准、媒体。每一次，都在场；每一条，都有时间、角色、地点。
+
+时间2018—2026
+
+城市北京 / 上海 / 深圳 / 重庆 / 杭州 / 南京 / 郑州
+
+GOSIM Shenzhen 2026DORA-rs 工作坊2026.10.16 · 深圳
+
+M-Robots OS 3.0正式发布2026.11.20 · 郑州
+
+ModelScope DevConNanjing 20262026.03 · 南京
+
+#### 按年份。
+
+2018—2026，从社区治理到机器人操作系统。
+
+#### 2026
+
+从项目到标准，从社区到真机。
+
+2026.11.20
+
+M-Robots OS 3.0 正式发布
+
+DORA 社区 · 发布见证 · 郑州
+
+微秒级实时、Agent Native 与群体智能；DORA 社区参与生态共建。相关：深开鸿报道 ↗
+
+2026.11.14—15
+
+COSCon'26 · 具身智能开源论坛
+
+DORA 社区 · 杭州
+
+具身智能全栈开源论坛；从 AI Infra、仿真、本体、灵巧操作到实时数据通路与推理加速。
+
+2026.10.22—24
+
+星闪 AIEP 标准与 DORA 协议栈同台发布
+
+DORA 协议栈 · CEIC2026 · 深圳
+
+星闪 AIEP 标准与 DORA 协议栈同步发布；ADORA max 多机共用大脑，拖尾时延低于 30ms。
+
+2026.10.16—17
+
+GOSIM Shenzhen 2026 · DORA-rs 工作坊
+
+讲者 · 深圳南山伊敦酒店
+
+DORA Workshop 8 位讲者；李扬开场《从代码到机器人》；真机与仿真两场黑客松。
+
+2026.08.08
+
+Community Over Code Asia 2026
+
+讲者 · 北京
+
+《DORA: Let WALL-E Return to Earth》；把 DORA 带到 Apache 社区。
+
+2026.06.26
+
+原点Talk Vol.10 · 机器人真正跑起来，还要什么？
+
+受访者 · 科技行者
+
+从数钢管 App 到 DORA：机器人本体和模型之外的底层软件体系、Rust 与零拷贝。
+
+2026.06.25—26
+
+2026 开放原子开源生态大会 · DORA 社区大会
+
+讲者 / 圆桌 · 北京亦庄
+
+李扬《基于 Rust 机器人开发—DORA-rs 框架技术解析》与圆桌；OCTOS、M-Robots、DORA-rs 架构分享与实机验证。
+
+2026.06.06
+
+AI Agent 时代的数据基础设施 · 北京站
+
+讲者 · Databend
+
+《从数字世界到物理世界，打通具身智能的数据血脉》；DORA 零拷贝与物理级实时性。
+
+2026.03.31
+
+AtomGit 源启高校 · 中国矿业大学（北京）站
+
+讲者 · 中国矿业大学（北京）
+
+《让瓦力重返地球》：DORA 的 Rust + Python、零拷贝、确定性数据流与国产化机器人方案。
+
+2026.03.28
+
+OS2ATC 2026 · 人工智能与机器人系统
+
+DORA 社区 · 北京语言大学
+
+第十三届开源操作系统年度技术会议；人工智能与机器人系统分会场。
+
+2026.03.21—22
+
+ModelScope DevCon Nanjing 2026
+
+DORA 社区 · 南京
+
+DORA 获 EAI-100 年度 10 大开源项目；全离线教育桌面机器人现场遥操夹取积木。
+
+2026
+
+世界人形机器人运动会
+
+参与者
+
+在真实赛场观察具身系统的边界与失败模式。
+
+#### 2025
+
+把 DORA 讲给更多社区听。
+
+2025.12.25
+
+第五届“海淀工匠杯” · 机器视觉感知赛道
+
+DORA 社区 · 赛事技术支持 · 北京
+
+Adora1 Nano 首秀：昇腾 310B + DoRobot，支撑数据采集、模型训练、部署与真机复现，全天稳定运行。
+
+2025.12.06—07
+
+COSCon'25 第十届中国开源年会
+
+讲者 · 北京
+
+DORA 双场：DoRobot 数据平台，以及李扬《基于 Rust 的机器人开发突破：DORA 框架技术解析》。
+
+2025.11.21—22
+
+2025 开放原子开发者大会
+
+讲者 / 工作坊 · 北京
+
+李扬两场演讲：数据流驱动 dora-rs、Rust 框架解析；昇腾 × DORA；3 小时实操工作坊。
+
+2025.11.09
+
+OpenLoong 高校行 · 北邮站
+
+讲者 · 北京邮电大学
+
+李扬讲 dora-rs；与智源陈贤生、GitCode、国家地方共建人形机器人创新中心同台，100+ 师生。
+
+2025.11.08
+
+OpenLoong 高校行 · 北科大站
+
+讲者 · 北京科技大学
+
+李扬讲 dora-rs；智源 RoboBrain、GitCode、OpenLoong 控制框架；百余名师生。
+
+2025.10.28
+
+GOSIM Hangzhou 2025 · Open AGI Forum 对话
+
+受访者 · GOSIM
+
+与 BAAI 陈贤生对谈：DORA 的“开源基石”与 RoboBrain 的“具身大脑”。
+
+2025.09.13—14
+
+GOSIM Hangzhou 2025 · Dora Workshop
+
+讲者 · 杭州
+
+DORA Workshop 11 个议题；李扬《Dora-rs 用 Rust 赋能下一代机器人开发》；与陈贤生对谈。
+
+2025.05.24
+
+Rust China Tour 北京站
+
+讲者 · 北京
+
+《dora-rs：用 Rust 赋能下一代机器人开发》；零拷贝、Apache Arrow 与 Zenoh。
+
+2025
+
+OS2ATC 2025 · DORA 机器人中间件
+
+讲师
+
+分享 DORA 机器人中间件的架构、零拷贝与机器人应用。
+
+2025
+
+HDC 2025 · ADORA1 PRO 实机展示
+
+参与者 · 深圳
+
+开源鸿蒙 + DORA 的四轮机械臂机器人完成感知、导航与抓取。
+
+2025
+
+DORA 中文社区 · 发起
+
+发起人 / 技术负责人 · 北京
+
+面向中文开发者的 DORA 学习、交流与共建社区；配套中文文档与两门课程。
+
+2025
+
+Upstream 2025 · DORA 项目导师
+
+DORA 项目导师 · 线上 / 北京
+
+Upstream 开源生态共创营，带团队做 DORA 的生态、产品与增长方案。
+
+#### 2024
+
+从企业软件，真正进入内核与机器人 OS。
+
+2024.06
+
+DORA 教程进入笔记
+
+作者
+
+系统记录 DORA 在 ArceOS / StarryOS 上的移植与调试。
+
+2024.05.28
+
+清华大学操作系统实验室训练营项目七《Dora-rs》
+
+讲者 · 北京
+
+讲课主题《让 Dora 在 ArceOS 上闪耀 —— RISC-V64 架构》。
+
+2024.04
+
+StarryOS syscall / ABI 系列记录
+
+作者 / 调试者
+
+记录 tokio、FastDDS 等负载在 ArceOS / StarryOS 上的 syscall 画像与缺失能力。
+
+2024.02
+
+首期自动驾驶 OS 开发中阶训练营
+
+Echo 队队长 / 优秀学员
+
+带队把 FastDDS 移植到 ArceOS；获优秀队长、优秀学员。
+
+#### 2018
+
+起点。
+
+2018
+
+开始系统学习 Rust
+
+开发者
+
+从 Rust 入门到系统编程，后来把笔记写成系统教材。
+
+#### 下一场，见。
+
+演讲 / 评审、课程 / 内训、社区共建、媒体访谈。
+
+邀请演讲 / 评审
+
+### 共建 — https://liyang.me/build.html
+
+Build / Co-build
+
+### 一起，做成。
+
+从机器人数据流框架，到无线标准、社区与真机；把开源做成可运行的系统。
+
+类型开源 / 标准 / 社区 / 真机
+
+角色开发 / 共建 / 治理
+
+方式开源协作
+
+#### 正在共建。
+
+从框架、标准到真机，以下是正在推进的主要项目。
+
+01Open Source
+
+#### DORA
+
+为具身智能而做的机器人数据流框架
+
+DORA 是面向具身智能的机器人数据流框架：Rust 内核、零拷贝通信、分布式部署。作为社区技术负责人，负责框架研发流程、架构设计与生态建设。
+
+RustDataflowEmbodied AI
+
+角色社区技术负责人 / 核心开发者
+
+时间至今
+
+AtomGit 仓库 ↗ GitHub 仓库 ↗
+
+02Community
+
+#### DORA 社区
+
+面向中文开发者的学习、交流与共建
+
+中文文档、课程与社区答疑；加入群聊或关注公众号，获取更新、活动与帮助。
+
+角色发起人
+
+时间2025–至今
+
+CommunityDocsCourses
+
+进入社区 ↗
+
+加入群聊 扫码加入社区交流群 关注公众号 获取课程、活动与更新
+
+03Standard
+
+#### 星闪 AIEP+ DORA 协议栈
+
+面向具身智能体的无线通信标准与开源协议栈
+
+星闪 AIEP 是面向具身智能体的无线通信标准；DORA 协议栈作为开源实现参与适配与验证，让机器人、传感器与边缘节点共享同一个连接底座。
+
+角色DORA 协议栈适配与验证
+
+时间2026
+
+SparkLinkProtocolValidation
+
+标准发布回顾 ↗
+
+04Community
+
+#### M-Robots
+
+多机协同机器人操作系统与社区
+
+M-Robots OS 是面向多机协同的机器人操作系统；DORA-rs 与其生态互通。作为 PMC 委员参与社区治理、版本共建与开放协作。
+
+角色PMC 委员
+
+时间至今
+
+CommunityPMCRobotics
+
+M-Robots 官方社区 ↗
+
+05SIG
+
+#### OpenLoong中间件 SIG
+
+人形机器人中间件技术共建
+
+OpenLoong 是人形机器人全栈开源项目；在中间件 SIG 参与技术共建与社区治理。
+
+角色核心成员
+
+时间2026–至今
+
+OpenLoongMiddlewareSIG
+
+OpenLoong 官网 ↗
+
+06Real Machine
+
+#### ADORA1 PRO
+
+开源鸿蒙 + DORA 的四轮机械臂机器人
+
+在真实环境中完成感知、导航与抓取；HDC 2025 实机展示。
+
+角色参与 / 真机联调
+
+时间2025
+
+OpenHarmonyDORARobot
+
+07Community
+
+#### LoopFun
+
+具身智能开源社区
+
+连接开发者、项目与真实场景；作为发起人参与社区发起与治理。
+
+角色发起人
+
+时间至今
+
+CommunityEmbodied AI
+
+08Research
+
+#### 清华大学操作系统实验室· DORA
+
+DORA 在 ArceOS / StarryOS 上的移植与调试
+
+在实验室参与 DORA 在 ArceOS / StarryOS 上的移植与调试，包括组件化 OS 的机器人负载适配，以及训练营项目七《Dora-rs》讲课。
+
+角色DORA 研发
+
+时间至今
+
+OSArceOSSyscall
+
+### 演讲 — https://liyang.me/speaker.html
+
+Speaker / Talks & Media
+
+### 把复杂的事，讲简单。
+
+具身智能 OS、DORA、机器人中间件、开源社区。给工程师、给社区、也给不写代码的人。
+
+方向具身智能 OS / DORA / 社区
+
+语言中文 / English
+
+形式现场 / 远程
+
+SPEAKER / BIO
+
+#### 主讲人简介
+
+Leon Li（李扬），系统架构师，15 年软件工程。DORA 社区技术负责人 / 核心开发者，清华大学操作系统实验室 DORA 研发，幻果软件创始人，LoopFun 具身智能开源社区发起人。长期从事具身智能机器人系统、机器人操作系统与国产化适配。
+
+分享方向
+
+具身智能 OSDORA开源社区
+
+SPEAKER / INFO
+
+#### 主办方资料
+
+高清头像、往期演讲照片与现场条件，按需提供。会议手册、主持人介绍或媒体使用，请在表单里说明场景。
+
+获取演讲资料
+
+邀请演讲 / 评审
+
+#### 代表性题目。
+
+可按听众背景定制深度——从大会通俗主旨到一线工程师工作坊。
+
+01 让瓦力重返地球：AI 时代的机器人“神经系统”
+
+面向大会主旨、高校与非技术听众：用通俗案例讲清大模型如何真正连上机器人身体，以及底层软件为何是关键瓶颈。
+
+02 机器人真正跑起来，还要什么？
+
+面向行业论坛、管理者与媒体对谈：抛开演示视频，聊聊从算法、本体到实时系统落地的真实卡点与工程判断。
+
+03 从代码到机器人：基于 Rust 与 DORA 的具身智能实践
+
+面向开发者大会与 Workshop：零拷贝数据流、低延迟通信、多模态接入与真机联调实战。
+
+04 当机器人遇上国产全栈：鸿蒙、昇腾与星闪实机落地
+
+面向架构师与企业内训：国产芯片、操作系统、无线标准（星闪 AIEP）与机器人中间件的集成经验与避坑指南。
+
+#### 现场记录。
+
+2018—2026，29 场；会议、高校、社区与媒体。
+
+##### 适合场景
+
+- 技术会议 / 开发者大会：主题演讲、圆桌、Workshop。
+
+- 高校课程 / 训练营：机器人 OS、DORA、系统调试。
+
+- 社区共建 / 开源工作坊：从入门到真机联调。
+
+- 企业内训 / 技术评审：架构、实时性、国产化适配。
+
+##### 完整活动记录
+
+按年份整理，包含每一场的角色、地点与现场文章。
+
+查看完整活动记录
+
+##### 现场条件
+
+- 麦克风（领夹或手持）、投影 / HDMI、转接头。
+
+- 可录屏 / 录像。
+
+- 远程：Zoom / 腾讯会议，稳定上行。
+
+##### 资料与设备
+
+高清头像、往期演讲照片、设备需求。需要一页 PDF 或完整资料，请在表单里说明。
+
+邀请演讲 / 评审
+
+### 联系 — https://liyang.me/contact.html
+
+Contact / Say Hello
+
+### 聊点，真的。
+
+演讲与评审、课程与内训、技术顾问、项目合作、媒体访谈。说说你的场景与卡点，我们先做一次技术判断。
+
+合作演讲 / 课程 / 顾问 / 项目
+
+WECHAT WORK / DIRECT
+
+#### 加企业微信，直接聊。
+
+项目合作、课程与内训、演讲邀请。扫码添加，备注来意。
+
+SCAN / WECHAT WORK企业微信扫码添加，直接沟通
+
+不管是技术难题、产品落地还是活动邀约，都可以直接说说你的场景与卡点。我们先做一次务实的技术判断，再决定要不要一起做。
+
+01 演讲 / 评审
+
+技术大会、高校分享、开源评审与圆桌对谈——既能给工程师讲底层，也能给非技术听众讲明白。
+
+02 课程 / 内训
+
+面向研发团队的实战内训：具身智能 OS、DORA 开发与真机排障，少走弯路。
+
+03 技术顾问 / 项目
+
+机器人接大模型太卡、动作发抖，或需要迁移到国产芯片/鸿蒙/星闪并跑通真机。
+
+04 媒体 / 访谈
+
+具身智能一线趋势、机器人底层软件、开源社区运营与工程实践。
+
+GITHUBgithub.com/LeonRust ↗COMMUNITYdoracc.com ↗COMPANYhuanguosoft.com ↗
+
+### 隐私说明 — https://liyang.me/privacy.html
+
+Privacy / 数据与联系
+
+### 你的信息，只用来说这件事。
+
+这份说明覆盖 liyang.me 的联系表单与站点统计：收集什么、为什么收集、保存多久、以及你怎么删除。
+
+生效日期2026-11-30
+
+适用范围liyang.me / en
+
+保留期限12 个月
+
+##### 01 / 谁在处理
+
+本站由李扬（Leon Li）个人运营。表单信息只用于回复你的咨询、邀请或合作意向，不进入营销列表，也不用于广告画像。本站不公开邮箱，联系入口是 联系页 的表单与企业微信。
+
+##### 02 / 收集哪些信息
+
+- 你填写的称呼、邮箱、留言内容。
+
+- 同意联系的勾选记录与提交时间。
+
+- 来源页面与语言版本，用来判断上下文。
+
+- 浏览器 UA 与来源页（Referer），用来排查提交失败和识别滥用。
+
+- IP 地址的不可逆哈希值：用于限流与反滥用，服务器不保存明文 IP。
+
+##### 03 / 为什么处理
+
+回复你的请求基于你的同意；限流、反垃圾与故障排查，属于维持服务安全与稳定的正当利益。不做自动化决策，不向你推送营销内容。
+
+##### 04 / 保存多久、存在哪里
+
+表单通过 api.liyang.me 接口接收，数据保存在中国大陆的服务器数据库中，默认保留 12 个月；反垃圾与操作审计日志保留 30 天。到期后自动删除，你也可以随时要求提前删除。
+
+##### 05 / 是否共享
+
+只有两类必要的第三方：云服务器服务商（阿里云）提供存储与计算；企业微信（腾讯）用于把新消息推送到我的工作群。不向其他第三方出售、出租或共享你的信息，也不做跨境传输。
+
+##### 06 / 安全措施
+
+全站 HTTPS；接口有频率限制、蜜罐与内容评分；数据库仅本机可访问；日志脱敏，不记录邮箱与留言正文；管理接口需要独立令牌，并记录操作审计。
+
+##### 07 / 你的权利
+
+你可以要求查询、更正或删除已提交的信息，也可以撤回同意。请通过 联系表单 提交，留言中注明「隐私请求」；我通常在 15 个工作日内处理。撤回同意后，我将停止基于该同意处理你的信息。
+
+##### 08 / 统计与 Cookie
+
+站点使用百度统计了解页面访问情况，它可能设置第三方 Cookie。本站自身不设置登录 Cookie，也不做跨站追踪。你可以用浏览器设置或隐私插件阻止统计脚本，不影响页面浏览与表单提交。
+
+##### 09 / 未成年人
+
+本站面向成年人的技术交流与合作，不面向未成年人收集信息。如误提交，请联系删除。
+
+##### 10 / 变更与联系
+
+说明更新时会修改本页顶部的生效日期。对隐私处理有疑问，请通过 联系表单 说明来意。
+
+## English Mirror
+
+### Home — https://liyang.me/en/
+
+Systems Architect · Embodied AI OS
+
+### Leon Li李扬
+
+Intelligence, back in the body.
+
+15 years in software. Now building the robot systems that connect AI brains to real hardware.
+
+From a steel-pipe counting app to a robot's nervous system and operating system.
+
+Explore open source Let’s talk
+
+LocationSuzhou / Beijing
+
+Open SourceDORA · gpujs · Mojing · RustCV
+
+NowDORA · Tsinghua University OS Lab
+
+ON STAGE / 2025 COSCON'25 · BEIJING
+
+COSCon'25 · 10th China Open Source Conference · Speaker2025.12.06 · Beijing
+
+#### Open-source works.
+
+From vision and LiDAR perception to robot dataflow, WebGPU 3D graphics, and offline industrial agents — building physical-world infrastructure from scratch in Rust.
+
+01 / Perception Vision & LiDAR RustCV · FAST-LIO
+
+02 / Dataflow & OS Core & Kernel DORA · ArceOS / StarryOS
+
+03 / 3D Graphics Rendering Mojing · gpujs (WebGPU)
+
+04 / Field & Edge Real Hardware ADORA1 PRO · ZhulongAgent
+
+01 / ROBOTICS DATAFLOW Technical Lead / Core Dev
+
+##### DORA (dora-rs)
+
+A high-speed "nervous system" for embodied robots
+
+An open-source Rust robot dataflow framework using zero-copy shared memory and distributed messaging to connect sensors, AI models, and actuators at ultra-low latency. Validated on NearLink AIEP multi-robot setups (<30 ms tail latency) and ported to ArceOS / StarryOS.
+
+RustZero-CopyEmbodied AI<30 ms tail
+
+GitHub Repo DORA Community
+
+02 / WEBGPU 3D ENGINE Founder / Author
+
+##### gpujs
+
+Next-generation WebGPU 3D engine powered by Rust
+
+Pairs a familiar, zero-dependency Three.js-style TypeScript API with a custom Rust + wgpu (Mojing) core. Uses GPU compute frustum culling, indirect drawing, and zero-copy WASM instancing to render 100k+ dynamic 3D objects smoothly across browsers and native desktops.
+
+Rust / wgpuWebGPUZero-Copy WASMGPU-Driven
+
+Visit gpujs.org GitHub Repo
+
+Rust / 3D Engine Core GitHub ↗
+
+##### Mojing
+
+A platform-agnostic, GPU-driven 3D rendering core written from scratch in Rust on wgpu, supporting native GPUs (Vulkan / Metal / DX12), headless offscreen rendering, and WebGPU — powering gpujs.
+
+RustwgpuGPU-Driven
+
+Founder / Authormojing-org/mojing
+
+Rust / Computer Vision GitHub ↗
+
+##### RustCV
+
+A pure-Rust computer vision alternative to OpenCV with no C++ or CMake toolchain: familiar OpenCV-style API, built-in cross-platform camera capture (Linux / macOS / Windows), and zero-copy processing.
+
+RustNo C++/CMakeCV
+
+AuthorRustCV/RustCV
+
+Rust / LiDAR SLAM GitHub ↗
+
+##### FAST-LIO
+
+A pure-Rust port of FAST-LIO2: LiDAR-inertial odometry, ikd-Tree mapping, and real-time sensor support, with no ROS dependency.
+
+RustLiDARNo ROS
+
+AuthorDoraCN/FAST-LIO
+
+Rust / Industrial Agent GitHub ↗
+
+##### ZhulongAgent
+
+An offline security and compliance review agent for air-gapped and high-risk industrial environments, running multimodal inference on a local Ascend NPU.
+
+RustOffline AgentAscend NPU
+
+AuthorLeonRust/ZhulongAgent
+
+All open source, books & courses
+
+#### What I’mbuilding now.
+
+From enterprise software, mobile, and vision to robot systems. Open-source frameworks, lab R&D, commercial delivery, and community building are all one line of work: taking robots from code to real machines.
+
+01 DORA (dora-rs)
+
+##### Community Technical Lead / Core Developer
+
+Open SourceRustEmbodied AI
+
+Leads R&D and ecosystem building for DORA — an open-source "nervous system" for robots that connects sensors, AI models, and actuators at ultra-low latency.
+
+- Architecture and core engineering: fast, reliable dataflow in Rust
+
+- Ecosystem and advocacy: speaker at GOSIM / Community Over Code Asia
+
+02 Tsinghua University OS Lab
+
+##### DORA R&D
+
+OSArceOS / StarryOSSyscall
+
+Long-term R&D on embodied robot operating systems, getting DORA running natively on next-generation OS kernels.
+
+- Porting DORA to ArceOS / StarryOS and solving low-level syscall and real-time issues
+
+- Instructor for Project 7, "Dora-rs", at the Tsinghua University OS Lab training camp
+
+03 Suzhou Huanguosoft Co., Ltd.
+
+##### Founder, Huanguosoft
+
+CompanyRoboticsDomestic Stack
+
+Commercial engineering and delivery: building embodied robot systems, domestic-stack adaptation, and custom software for robotics teams.
+
+- Full-stack DORA adaptation across domestic compute, OpenHarmony/openEuler, NearLink, and AI models
+
+- Real-robot integration to solve latency, jitter, and stability bottlenecks
+
+04 LoopFun Embodied AI Community
+
+##### LoopFun Founder
+
+CommunityEmbodied AIOpen Source
+
+Founded the LoopFun Embodied AI Community to bring algorithm engineers, hardware builders, and real-world scenarios together.
+
+- Community founding and governance
+
+- Co-building open-source embodied AI projects with real-world validation
+
+05 Huawei CANN Core Developer · M-Robots PMC · OpenLoong SIG
+
+##### Ecosystem & Education
+
+CANNPMCSIGMentoring
+
+Contributing to compute ecosystems, robotics governance, and open-source mentoring: Huawei CANN Core Developer, M-Robots PMC member, OpenLoong Middleware SIG core member, and GSoC / OSPP mentor.
+
+- Adapting embodied AI and robotics workloads for Huawei Ascend compute
+
+- Open-source governance and standards for multi-robot and humanoid platforms
+
+- Mentoring students in Google Summer of Code (GSoC) and OSPP
+
+Full experience Co-build & standards (NearLink AIEP / M-Robots / OpenLoong)
+
+#### Talks & on site.
+
+Talks, mentoring, community, standards, media — I'm in the room each time.
+
+GOSIM Shenzhen 2026DORA-rs workshop2026.10.16 · Shenzhen
+
+2026.11.20
+
+M-Robots OS 3.0 released
+
+DORA Community · Zhengzhou
+
+2026.11.14
+
+COSCon'26 · Embodied AI Open Source Forum
+
+DORA Community · Hangzhou
+
+2026.10.22
+
+NearLink AIEP Standard & DORA Protocol Stack
+
+DORA Protocol Stack · Shenzhen
+
+2026.10.16
+
+GOSIM Shenzhen 2026 · DORA-rs workshop
+
+Speaker · Shenzhen
+
+2026.08.08
+
+Community Over Code Asia 2026
+
+Speaker · Beijing
+
+M-Robots OS 3.0Official release2026.11.20 · Zhengzhou
+
+ModelScope DevConNanjing 20262026.03 · Nanjing
+
+Activities All activities View timeline ↗
+
+Origin Talk Vol.10 (CN) What Does It Take to Make Robots Actually Run? In-depth interview on robot OS & dataflow ↗ CEIC 2026 · Standard Release (CN) NearLink AIEP + DORA Protocol Stack Multi-robot shared brain, <30 ms tail latency ↗ GOSIM Shenzhen 2026 DORA-rs Workshop Opening Speaker From Code to Robot & real-hardware hackathon ↗
+
+#### Books & courses.
+
+Field troubleshooting and systems engineering methods written down for self-study and team training.
+
+BOOK & 56-HOUR COURSE / 2026—
+
+#### Operating Systems forEmbodied Robots
+
+28-lesson companion book and 56-hour hands-on course built around frequency mismatch and 25 real system failure cases, from kernel internals to stable real robots.
+
+Open book & syllabus ↗ COMMUNITY COURSE / 2025
+
+#### Learn DORAfrom Scratch
+
+A project-driven starter course from the DORA Chinese community: 8 hands-on projects taking you from zero to a robot that can see and grasp.
+
+Open community course ↗
+
+View all works & 7 modules
+
+05 / CONTACT
+
+#### Let's talkfor real.
+
+Whether it's a technical bottleneck, product delivery, or an event invitation, tell me your context and goals. We'll start with a practical technical assessment, then decide whether to work together.
+
+01 Talks / Review
+
+Conferences, university talks, reviews, and panels — deep enough for engineers, clear enough for non-technical audiences.
+
+02 Courses / Training
+
+Hands-on team training on embodied AI OS, DORA development, and real-robot troubleshooting.
+
+03 Advisory / Projects
+
+High latency or jitter when connecting AI models to robots, or migrating to domestic chips, OpenHarmony, and NearLink on real hardware.
+
+04 Media / Interviews
+
+Frontline embodied AI trends, robot systems software, open-source communities, and engineering practice.
+
+GITHUBgithub.com/LeonRust ↗ COMMUNITYdoracc.com ↗ COMPANYhuanguosoft.com ↗
+
+### Works — https://liyang.me/en/works.html
+
+Works / Book, Course & More
+
+### Things I’ve built.
+
+Open-source projects, books, and courses — working code up front, and field-tested engineering methods written down.
+
+Open sourceDORA / gpujs / Mojing / RustCV / FAST-LIO / ZhulongAgent
+
+BookOperating Systems for Embodied Robots
+
+Course7 modules · 28 lessons · 25 case studies
+
+#### Open-source projects.
+
+Code you can run directly: spanning vision and LiDAR perception, robot dataflow, WebGPU 3D graphics, and offline industrial agents in Rust.
+
+01 / Perception Vision & LiDAR RustCV · FAST-LIO
+
+02 / Dataflow & OS Core & Kernel DORA · ArceOS / StarryOS
+
+03 / 3D Graphics Rendering Mojing · gpujs (WebGPU)
+
+04 / Field & Edge Real Hardware ADORA1 PRO · ZhulongAgent
+
+01 / ROBOTICS DATAFLOW Technical Lead / Core Dev
+
+##### DORA (dora-rs)
+
+A high-speed "nervous system" for embodied robots
+
+A robot dataflow framework for embodied AI with a Rust core, zero-copy communication, and distributed deployment — validated on NearLink AIEP multi-robot setups (<30 ms tail latency) and ported to ArceOS / StarryOS.
+
+RustDataflowZero-CopyRobotics
+
+GitHub Repo DORA Community
+
+02 / WEBGPU 3D ENGINE Founder / Author
+
+##### gpujs
+
+Next-generation WebGPU 3D engine powered by Rust
+
+A next-generation WebGPU 3D rendering engine powered by Rust (wgpu / Mojing core): a familiar Three.js-style TypeScript API backed by GPU-driven rendering and zero-copy WASM instancing for browsers and native desktops.
+
+RustWebGPUZero-Copy WASM3D Engine
+
+Visit gpujs.org GitHub Repo
+
+Rust / 3D Engine Core GitHub ↗
+
+##### Mojing
+
+A platform-agnostic, GPU-driven 3D rendering core written from scratch in Rust on wgpu, supporting native GPUs (Vulkan / Metal / DX12), headless offscreen rendering, and WebGPU — the engine powering gpujs.
+
+RustwgpuGPU-Driven
+
+Founder / Authormojing-org/mojing
+
+Rust / Computer Vision GitHub ↗
+
+##### RustCV
+
+A pure-Rust computer vision alternative to OpenCV with no C++ or CMake toolchain: familiar OpenCV-style API, built-in cross-platform camera capture (Linux / macOS / Windows), and zero-copy processing.
+
+RustNo C++/CMakeCV
+
+AuthorRustCV/RustCV
+
+Rust / LiDAR GitHub ↗
+
+##### FAST-LIO
+
+A pure-Rust port of FAST-LIO2: LiDAR-inertial odometry, ikd-Tree mapping, and real-time sensor support, with no ROS dependency.
+
+RustLiDARSLAM
+
+AuthorDoraCN/FAST-LIO
+
+Rust / Agent GitHub ↗
+
+##### ZhulongAgent
+
+ZhulongAgent: an offline security and compliance review agent for air-gapped, disconnected, and high-risk industrial environments, running multimodal inference on a local Ascend NPU.
+
+RustAgentAscend
+
+AuthorLeonRust/ZhulongAgent
+
+More repositories
+
+#### Books & courses.
+
+Systematic engineering methods written down, paired with real-robot troubleshooting labs.
+
+Book / 2026—
+
+#### Operating Systems forEmbodied Robots
+
+The 28-lesson companion book. A complete method, readable on its own or looked up chapter by chapter; its seven modules follow “frequency mismatch” as the through-line.
+
+Open the book ↗Community Course / 2025
+
+#### Learn DORAfrom Scratch
+
+A project-driven starter course from the DORA Chinese community; 8 small projects, from zero to “see it and grasp it.”
+
+Open the course ↗
+
+OS Book
+
+##### A complete method, read on your own
+
+The 28-lesson companion book for Operating Systems for Embodied Robots, covering 7 modules and 25 real-world failure cases; made for looking up by chapter and coming back to.
+
+OS Full Course
+
+##### Paced, with checkpoints
+
+7 modules × 4 lessons, 56 class hours; the fourth lesson of each module is interleaved hands-on work, with labs, checkpoints, and feedback (distinct from the community DORA starter course above).
+
+#### Seven modules of the OS course.
+
+Not a Rust syntax course; a hands-on path from “seeing the system” to “landing on real hardware.”
+
+M0See the system first
+
+Processes, ELF, syscalls, and an observation toolbox.
+
+M1Where the boundary is
+
+ABI, numbering, structs, errno, and silent errors.
+
+METhe embodied time contract
+
+Four kinds of timing, end-to-end budgets, and jitter.
+
+M2Make the kernel hear you
+
+The dispatch chain, adding a syscall, real fixes versus fake ones.
+
+M3Time is correctness
+
+Real-time, scheduling, and priority inversion.
+
+M4How data flows
+
+Zero-copy, shared memory, and distribution.
+
+M5Land it on hardware
+
+Compute, buses, the domestic stack, and real robots.
+
+##### Courses and in-house training
+
+Need to bring the course into your team, or run an internal training session?
+
+Course collaboration / In-house training
+
+### About — https://liyang.me/en/about.html
+
+About / Leon Li
+
+### Bring intelligenceback to the body.
+
+Leon Li (李扬), systems architect. 15 years in software, from a steel-pipe counting app to robot operating systems and embodied AI.
+
+LocationSuzhou / Beijing
+
+Experience15 years in software
+
+NowDORA · Tsinghua University OS Lab
+
+#### 01 / Start in the field
+
+Not with a tech stack. With the field.
+
+My first project was a steel-pipe counting app. Dust, glare, stacked pipes: the algorithm had to work under real conditions, not in a demo video. After that I spent a long stretch on enterprise software, web, mobile and desktop, mini programs, embedded systems, computer vision, AI and IoT.
+
+None of it was pure research. Every problem came with field conditions: lighting, network, devices, delivery dates, the people using it. Technology choices start from constraints, not from how popular a framework is.
+
+That is why I work on embodied AI now: robots push the field to its limit. Model, operating system, bus, compute, body — if any layer is wrong, the system does not move.
+
+Full experience
+
+“Look at the field first,then choose the technology.”Working principle / 01
+
+#### 02 / Deeper into the system
+
+Down from applications, to the system boundary.
+
+In 2024 I joined the autonomous driving OS training camp and ported FastDDS to ArceOS. That was not “taking a course” — it was the first time I put a real workload on a componentized operating system and watched where it broke.
+
+Afterwards, at the Tsinghua University OS Lab, I worked on DORA porting, syscall debugging and training camp lectures. The path was not a sudden turn to the low level; it was going down from applications to the system boundary, then writing field problems up as reproducible records.
+
+2024.02 Autonomous Driving OS Training Camp
+
+FastDDS → ArceOS; outstanding team lead, outstanding student.
+
+2024.04 StarryOS syscall / ABI notes
+
+Syscall profiles and missing capabilities for tokio and FastDDS.
+
+2024.05 Tsinghua University OS Lab training camp
+
+Lecture on Project 7, “Dora-rs”: making Dora shine on ArceOS.
+
+2025— DORA community and Chinese-language courses
+
+From personal notes to community, courses and standards.
+
+#### 03 / What I do now
+
+Three things, one thread.
+
+I do three things now: community and R&D for DORA, DORA R&D at the Tsinghua University OS Lab, and embodied AI system development at Huanguosoft. I also founded the LoopFun embodied AI open-source community and serve as a GSoC / OSPP mentor.
+
+They are not three unrelated jobs but one thread: taking embodied AI from code to real robots, and from real robots back to reproducible systems.
+
+See full roles
+
+DORA Dataflow (robot nervous system)
+
+Connecting sensors, AI brains, and actuators at ultra-low latency into a foundation robots can actually rely on.
+
+Tsinghua University OS Lab OS porting
+
+Putting DORA on ArceOS / StarryOS, handling syscalls and real-time behavior.
+
+Huanguosoft Real robots and domestic stack
+
+Taking the system to real robots, domestic compute, NearLink and the field.
+
+LoopFun / community People
+
+Connecting developers, projects and real scenarios.
+
+#### 04 / Questions I care about
+
+Not slogans. Criteria.
+
+01
+
+##### Real systems
+
+Can it hold up on real robots, in real settings, under real failures? Passing a demo does not count; running continuously does.
+
+02
+
+##### Time scales
+
+How 1 kHz control and 10 Hz inference hold together in one system. A robotic arm adjusts a thousand times a second while an AI model thinks ten times a second; if those rhythms fall out of sync, the robot jitters or fails — average latency is not the answer, jitter is.
+
+03
+
+##### Reproducible
+
+Can someone else follow your record and get the same result? Experience without a reproducible path rarely becomes method.
+
+#### 05 / What I do not do
+
+Clear boundaries make collaboration simple.
+
+- I do not teach introductory Rust syntax or ROS2 basics.
+
+- I do not write architecture commentary without logs or a reproducible path.
+
+- I do not put “mentor / lecturer” ahead of “engineer”.
+
+- I do not package projects without real robots or field work as “deployed”.
+
+“Engineerbefore lecturer.”Working principle / 02
+
+#### 06 / Talks and media
+
+Make complex things simple.
+
+GOSIM Shenzhen / Hangzhou, Community Over Code Asia, COSCon, the OpenAtom open-source ecosystem conference, Databend meetup, OS2ATC, Origin Talk. Full list under Activities; talk topics and organizer materials under Speaking.
+
+Let’s talk
+
+### Experience — https://liyang.me/en/experience.html
+
+Experience / 15 Years
+
+### 15 years,from applications to the stack.
+
+Enterprise software, mobile, computer vision, then robot operating systems and embodied AI. Every step left something that can be verified.
+
+Experience15+ years
+
+Roles10 roles
+
+LocationSuzhou / Beijing
+
+#### 01 / Now
+
+Not a résumé table — what I am doing now.
+
+01 DORA (dora-rs)
+
+##### Community Technical Lead / Core Developer
+
+Open SourceRustEmbodied AI
+
+Own the full R&D process and ecosystem for DORA — an open-source "nervous system" for robots that connects sensors, AI models, and actuators at ultra-low latency.
+
+- Project R&D process, architecture, and technology selection
+
+- Domestic compute, OpenHarmony, openEuler, and NearLink adaptation
+
+Present
+
+02 Tsinghua University OS Lab
+
+##### DORA R&D
+
+OSArceOS / StarryOSSyscall
+
+Long-term DORA R&D for embodied robot operating systems, owning the full project lifecycle and ecosystem deployment.
+
+- DORA porting and syscall debugging on ArceOS / StarryOS
+
+- Robot workload adaptation for componentized operating systems
+
+- Lectures on training camp Project 7, “Dora-rs”
+
+Present
+
+03 Suzhou Huanguosoft Software Co., Ltd.
+
+##### Founder, Huanguosoft
+
+CompanyRoboticsDomestic Stack
+
+Focused on embodied robot system development, alongside custom software work.
+
+- Embodied robot system development built on DORA
+
+- Full-stack adaptation for domestic compute, OpenHarmony, openEuler, and NearLink AIEP
+
+Present
+
+04 LoopFun Embodied AI Community
+
+##### LoopFun Founder
+
+CommunityEmbodied AIOpen Source
+
+Founded the LoopFun embodied AI open-source community, connecting developers, projects, and real scenarios.
+
+- Community founding and governance
+
+- Co-building embodied AI open-source projects
+
+Present
+
+05 Huawei CANN · M-Robots PMC · OpenLoong SIG · GSoC / OSPP
+
+##### Ecosystem & Education
+
+CANNPMCSIGMentoring
+
+Bringing DORA into compute, community governance, and standards, while mentoring in open source.
+
+- Huawei CANN core developer
+
+- M-Robots PMC member, OpenLoong Middleware SIG core member
+
+- GSoC / OSPP mentor
+
+Present
+
+#### 02 / Community and education
+
+From projects to people.
+
+06 DORA Chinese Community
+
+##### Founder
+
+CommunityDocsCourses
+
+A DORA community for Chinese-speaking developers to learn, exchange, and co-build.
+
+- Founded in 2025; Chinese documentation and two Chinese-language courses
+
+- “Learning DORA from Scratch” and “DORA Fundamentals”
+
+2025–Present
+
+07 Tsinghua University Embodied AI Robotics Training Camp
+
+##### Mentor
+
+MentoringEmbodied AI
+
+Mentor at a training camp focused on embodied AI and robotics.
+
+2026–Present
+
+08 OS2ATC
+
+##### Lecturer
+
+OSMiddleware
+
+Talked about DORA robot middleware in the OS community, connecting OS and embodied AI.
+
+2025
+
+09 Google Summer of Code / OSPP
+
+##### GSoC / OSPP Mentor
+
+MentoringOpen Source
+
+Mentor for OSPP (Open Source Promotion Plan) and Google Summer of Code.
+
+Long-term
+
+10 Earlier career
+
+##### Software Engineer / Systems Architect
+
+EnterpriseMobileCV
+
+Roughly 2010–2023: enterprise software, web, mobile and desktop, mini programs, embedded systems, computer vision, AI, IoT, and digital twins.
+
+c. 2010–2023
+
+#### 03 / Capability map
+
+Not percentages — the edges of what I can deliver.
+
+- OS / real-time control: ArceOS / StarryOS porting and syscall debugging to solve timing and jitter in high-frequency robot control.
+
+- Embodied AI systems: connecting perception, AI models, and actuators into closed loops with DORA on real robots.
+
+- Dataflow / zero-copy: shared memory and distributed communication to cut latency between sensors and AI inference.
+
+- Domestic stack: full-stack adaptation across Ascend CANN, OpenHarmony, openEuler, and NearLink AIEP.
+
+- Full-stack & 3D rendering: enterprise software, web/mobile, pure-Rust computer vision (RustCV), and WebGPU 3D engines (gpujs / Mojing).
+
+- Community / teaching: DORA Chinese Community, LoopFun, university bootcamps, and GSoC / OSPP mentoring.
+
+#### 04 / How I work
+
+Five steps, no skipping.
+
+- Define the problem → break the boundaries → make it run → quantify → deliver.
+
+- Every role states concrete actions and results.
+
+Let’s talk
+
+### Activities — https://liyang.me/en/activities.html
+
+Activities / 2018—2026
+
+### On site, in person.
+
+Talks, mentoring, community, standards, media. Every time, in the room; every entry, with time, role, and place.
+
+Dates2018—2026
+
+CitiesBeijing / Shanghai / Shenzhen / Chongqing / Hangzhou / Nanjing / Zhengzhou
+
+GOSIM Shenzhen 2026DORA-rs workshop2026.10.16 · Shenzhen
+
+M-Robots OS 3.0Official release2026.11.20 · Zhengzhou
+
+ModelScope DevConNanjing 20262026.03 · Nanjing
+
+#### By year.
+
+2018—2026, from community governance to robot operating systems.
+
+#### 2026
+
+From projects to standards, from community to real robots.
+
+2026.11.20
+
+M-Robots OS 3.0 officially released CN
+
+DORA community · Release witness · Zhengzhou
+
+Microsecond-level real-time, Agent Native, and swarm intelligence; the DORA community joined the ecosystem co-build.Related: Shenkaihong coverage ↗ CN
+
+2026.11.14—15
+
+COSCon'26 · embodied AI open source forum CN
+
+DORA community · Hangzhou
+
+A full-stack embodied AI open source forum; from AI Infra and simulation to robot bodies, dexterous manipulation, real-time data paths, and inference acceleration.
+
+2026.10.22—24
+
+NearLink AIEP standard and the DORA stack launch on the same stage CN
+
+DORA stack · CEIC2026 · Shenzhen
+
+The NearLink AIEP standard and the DORA stack shipped together; ADORA max shares one brain across robots, with trailing latency below 30 ms.
+
+2026.10.16—17
+
+GOSIM Shenzhen 2026 · DORA-rs Workshop CN
+
+Speaker · Shenzhen Nanshan Yidun Hotel
+
+DORA Workshop with 8 speakers; Leon Li opened with “From Code to Robots”; two hackathons, on real robots and in simulation.
+
+2026.08.08
+
+Community Over Code Asia 2026 CN
+
+Speaker · Beijing
+
+“DORA: Let WALL-E Return to Earth”; bringing DORA to the Apache community.
+
+2026.06.26
+
+Origin Talk Vol.10 · What does it really take to get robots running? CN
+
+Interviewee · TechWalker
+
+From a steel-pipe counting app to DORA: the software layer beneath robot bodies and models, Rust, and zero-copy.
+
+2026.06.25—26
+
+OpenAtom Open Source Ecosystem Conference 2026 · DORA Community Day CN
+
+Speaker / Panel · Beijing Yizhuang
+
+Leon Li’s “Rust-Based Robot Development: A Technical Deep Dive into the DORA-rs Framework,” plus a panel; OCTOS, M-Robots, and DORA-rs architecture talks with on-hardware verification.
+
+2026.06.06
+
+Data Infrastructure in the AI Agent Era · Beijing CN
+
+Speaker · Databend
+
+“From the Digital World to the Physical World: Unblocking the Data Veins of Embodied AI”; DORA’s zero-copy and physical-level real-time behavior.
+
+2026.03.31
+
+AtomGit Campus Program · China University of Mining and Technology (Beijing) CN
+
+Speaker · China University of Mining and Technology (Beijing)
+
+“Let WALL-E Return to Earth”: DORA’s Rust + Python, zero-copy, deterministic dataflow, and a domestic robot stack.
+
+2026.03.28
+
+OS2ATC 2026 · AI and Robot Systems CN
+
+DORA community · Beijing Language and Culture University
+
+The 13th annual open source operating system conference; the AI and robot systems track.
+
+2026.03.21—22
+
+ModelScope DevCon Nanjing 2026 CN
+
+DORA community · Nanjing
+
+DORA was named one of the EAI-100 top 10 open source projects of the year; a fully offline educational desktop robot was teleoperated on site to pick up blocks.
+
+2026
+
+World Humanoid Robot Games
+
+Participant
+
+Observing the limits and failure modes of embodied systems on a real competition floor.
+
+#### 2025
+
+Telling more communities about DORA.
+
+2025.12.25
+
+The 5th “Haidian Craftsman Cup” · Machine Vision Perception Track CN
+
+DORA community · Event technical support · Beijing
+
+Adora1 Nano debut: Ascend 310B + DoRobot, supporting data collection, model training, deployment, and real-robot reproduction, stable all day.
+
+2025.12.06—07
+
+COSCon'25 · The 10th China Open Source Annual Conference CN
+
+Speaker · Beijing
+
+Two DORA sessions: the DoRobot data platform, and Leon Li’s “Breakthroughs in Rust-Based Robot Development: A Technical Deep Dive into the DORA Framework.”
+
+2025.11.21—22
+
+OpenAtom Developer Conference 2025 CN
+
+Speaker / Workshop · Beijing
+
+Two talks by Leon Li: dataflow-driven dora-rs and a Rust framework deep dive; Ascend × DORA; a 3-hour hands-on workshop.
+
+2025.11.09
+
+OpenLoong Campus Tour · BUPT CN
+
+Speaker · Beijing University of Posts and Telecommunications
+
+Leon Li spoke on dora-rs alongside Chen Xiansheng of BAAI, GitCode, and the National-Local Joint Humanoid Robot Innovation Center, with 100+ faculty and students.
+
+2025.11.08
+
+OpenLoong Campus Tour · USTB CN
+
+Speaker · University of Science and Technology Beijing
+
+Leon Li spoke on dora-rs; BAAI RoboBrain, GitCode, and the OpenLoong control framework; 100+ faculty and students.
+
+2025.10.28
+
+GOSIM Hangzhou 2025 · Open AGI Forum conversation CN
+
+Interviewee · GOSIM
+
+In conversation with BAAI’s Chen Xiansheng: DORA as an “open source cornerstone” and RoboBrain as an “embodied brain.”
+
+2025.09.13—14
+
+GOSIM Hangzhou 2025 · Dora Workshop CN
+
+Speaker · Hangzhou
+
+DORA Workshop with 11 sessions; Leon Li’s “Dora-rs: Empowering the Next Generation of Robot Development with Rust”; a conversation with Chen Xiansheng.
+
+2025.05.24
+
+Rust China Tour · Beijing CN
+
+Speaker · Beijing
+
+“dora-rs: Empowering the Next Generation of Robot Development with Rust”; zero-copy, Apache Arrow, and Zenoh.
+
+2025
+
+OS2ATC 2025 · DORA robot middleware
+
+Lecturer
+
+Presented the DORA robot middleware architecture, zero-copy, and robot applications.
+
+2025
+
+HDC 2025 · ADORA1 PRO real-robot demo
+
+Participant · Shenzhen
+
+An OpenHarmony + DORA four-wheeled robot with an arm handled perception, navigation, and grasping.
+
+2025
+
+DORA Chinese community · Founded
+
+Founder / Tech lead · Beijing
+
+A DORA community for Chinese-speaking developers to learn, exchange, and co-build, with Chinese documentation and two courses.
+
+2025
+
+Upstream 2025 · DORA project mentor
+
+DORA project mentor · Online / Beijing
+
+The Upstream open source co-creation camp; led a team on DORA’s ecosystem, product, and growth plans.
+
+#### 2024
+
+From enterprise software into kernels and robot operating systems.
+
+2024.06
+
+DORA tutorial porting notes
+
+Author
+
+Systematic notes on porting and debugging DORA on ArceOS / StarryOS.
+
+2024.05.28
+
+Tsinghua University OS Lab Bootcamp, Project 7: “Dora-rs”
+
+Speaker · Beijing
+
+Lecture topic: “Making Dora Shine on ArceOS — RISC-V64 Architecture.”
+
+2024.04
+
+StarryOS syscall / ABI series
+
+Author / Debugger
+
+Documented syscall profiles and missing capabilities for workloads such as tokio and FastDDS on ArceOS / StarryOS.
+
+2024.02
+
+Autonomous Driving OS Development Intermediate Bootcamp (Cohort 1) CN
+
+Echo team lead / Outstanding student
+
+Led the team porting FastDDS to ArceOS; named outstanding team lead and outstanding student.
+
+#### 2018
+
+The starting point.
+
+2018
+
+Began learning Rust systematically
+
+Developer
+
+From Rust basics to systems programming; the notes later became a systems textbook.
+
+#### Next up, see you there.
+
+Talks / judging, courses / in-house training, community co-build, media interviews.
+
+Invite me to speak or judge
+
+### Co-build — https://liyang.me/en/build.html
+
+Build / Co-build
+
+### Together,make it real.
+
+From robot dataflow frameworks to wireless standards, communities, and real robots — turning open source into systems that run.
+
+TypeOpen source / Standards / Community / Real robots
+
+RoleDevelopment / Co-build / Governance
+
+ApproachOpen-source collaboration
+
+#### Co-building now.
+
+From frameworks and standards to real robots, these are the main projects in progress.
+
+01Open Source
+
+#### DORA
+
+A robot dataflow framework built for embodied AI
+
+DORA is a robot dataflow framework for embodied AI: a Rust core, zero-copy communication, and distributed deployment. As Community Technical Lead, I own the framework development process, architecture design, and ecosystem building.
+
+RustDataflowEmbodied AI
+
+RoleCommunity Technical Lead / Core Developer
+
+TimelinePresent
+
+AtomGit repo ↗ GitHub repo ↗
+
+02Community
+
+#### DORA Community
+
+Learning, discussion, and co-building for Chinese-speaking developers
+
+Chinese-language docs, courses, and community Q&A. Join the group chat or follow the official account for updates, events, and help.
+
+RoleFounder
+
+Timeline2025–Present
+
+CommunityDocsCourses
+
+Enter the community ↗
+
+Join the group chat Scan to join the community chat Follow the official account Courses, events, and updates
+
+03Standard
+
+#### NearLink AIEP+ DORA Protocol Stack
+
+A wireless communication standard and open-source stack for embodied agents
+
+NearLink AIEP is a wireless communication standard for embodied agents. The DORA protocol stack takes part as an open-source implementation for adaptation and validation, letting robots, sensors, and edge nodes share one connectivity foundation.
+
+RoleDORA protocol stack adaptation and validation
+
+Timeline2026
+
+NearLinkProtocolValidation
+
+Standard release recap ↗
+
+04Community
+
+#### M-Robots
+
+A robot operating system for multi-robot collaboration, and its community
+
+M-Robots OS is a robot operating system for multi-robot collaboration; DORA-rs interoperates with its ecosystem. As a PMC member I take part in community governance, release co-building, and open collaboration.
+
+RolePMC member
+
+TimelinePresent
+
+CommunityPMCRobotics
+
+Official M-Robots community ↗
+
+05SIG
+
+#### OpenLoongMiddleware SIG
+
+Co-building middleware for humanoid robots
+
+OpenLoong is a full-stack open-source humanoid robot project; within the Middleware SIG I take part in technical co-building and community governance.
+
+RoleCore member
+
+Timeline2026–Present
+
+OpenLoongMiddlewareSIG
+
+OpenLoong website ↗
+
+06Real Robot
+
+#### ADORA1 PRO
+
+An OpenHarmony + DORA four-wheeled robot with an arm
+
+Perception, navigation, and grasping in real environments; demonstrated on real hardware at HDC 2025.
+
+RoleContributor / real-robot integration
+
+Timeline2025
+
+OpenHarmonyDORARobot
+
+07Community
+
+#### LoopFun
+
+An embodied AI open-source community
+
+Connecting developers, projects, and real-world scenarios; as a founder I take part in founding and governing the community.
+
+RoleFounder
+
+TimelinePresent
+
+CommunityEmbodied AI
+
+08Research
+
+#### Tsinghua University OS Lab· DORA
+
+Porting and debugging DORA on ArceOS / StarryOS
+
+At the lab I work on porting and debugging DORA on ArceOS / StarryOS, including adapting robotic workloads to the componentized OS, and teaching bootcamp Project 7, “Dora-rs.”
+
+RoleDORA R&D
+
+TimelinePresent
+
+OSArceOSSyscall
+
+### Speaking — https://liyang.me/en/speaker.html
+
+Speaker / Talks & Media
+
+### Making complexthings simple.
+
+Embodied AI OS, DORA, robotics middleware, and open-source communities. For engineers, for communities, and for people who don't write code.
+
+FocusEmbodied AI OS / DORA / Community
+
+LanguagesChinese / English
+
+FormatIn person / Remote
+
+SPEAKER / BIO
+
+#### Ready-to-use bios
+
+Short bio (~50 words)
+
+Leon Li (李扬) is a systems architect with 15 years in software, DORA Community Technical Lead, DORA R&D engineer at the Tsinghua University OS Lab, founder of Huanguosoft and LoopFun, and creator of open-source Rust projects including gpujs, Mojing, and RustCV.
+
+Full bio (~110 words)
+
+Leon Li (李扬) is a systems architect focused on embodied AI operating systems and Rust infrastructure. With 15 years of software engineering experience from industrial apps to OS kernels, he serves as DORA (dora-rs) Community Technical Lead, conducts DORA OS porting at the Tsinghua University OS Lab, and founded Suzhou Huanguosoft Co., Ltd. and the LoopFun Embodied AI Community. He is also the creator of gpujs (a Rust + WebGPU 3D engine), Mojing, and RustCV, and contributes as a Huawei CANN Core Developer, M-Robots PMC member, OpenLoong Middleware SIG core member, and GSoC / OSPP mentor.
+
+Talk topics
+
+Embodied AI OSDORARust & WebGPUOpen-source community
+
+SPEAKER / INFO
+
+#### For organizers
+
+Copy either bio on the left directly for conference schedules or host introductions. Stage photos and additional materials are available on request (timezone: UTC+8).
+
+Invite for a talk / review
+
+Download stage photo (WebP)
+
+#### Sample talk topics.
+
+Tailored to the audience — from accessible keynotes to hands-on engineering workshops.
+
+01 Let WALL-E Return to Earth: A Robot’s “Nervous System” in the AI Era
+
+For keynotes, universities, and general audiences: how AI models actually connect to real robot hardware, and why systems software is the hidden bottleneck.
+
+02 What Does It Take to Make Robots Actually Run?
+
+For industry panels, founders, and media interviews: beyond demo videos, the real engineering gaps between models, hardware, and reliable field deployment.
+
+03 From Code to Robot: Embodied AI in Practice with Rust and DORA
+
+For developer conferences and workshops: zero-copy dataflow, low-latency messaging, multimodal pipelines, and real-robot integration.
+
+04 Robotics on the Domestic Stack: OpenHarmony, Ascend, and NearLink in Practice
+
+For architects and corporate training: lessons from integrating domestic compute, OS kernels, NearLink AIEP wireless standards, and robotics middleware on real machines.
+
+#### Track record.
+
+2018—2026, 29 sessions: conferences, universities, communities, and media.
+
+##### Where it fits
+
+- Tech conferences / developer events: keynotes, panels, workshops.
+
+- University courses / bootcamps: robot OS, DORA, systems debugging.
+
+- Community co-building / open-source workshops: from first steps to real-robot integration.
+
+- Corporate training / technical review: architecture, real-time behavior, domestic-stack adaptation.
+
+##### Full record
+
+Organized by year, with the role, location, and write-up for each session.
+
+See the full record
+
+##### On-site setup
+
+- Microphone (lavalier or handheld), projector / HDMI, and adapters.
+
+- Screen recording / video recording allowed.
+
+- Remote: Zoom / Google Meet, with a stable uplink (UTC+8).
+
+##### Materials & equipment
+
+Headshots, past talk photos, and equipment needs. If you need a one-page PDF or the full kit, say so in the form.
+
+Invite for a talk / review
+
+### Contact — https://liyang.me/en/contact.html
+
+Contact / Say Hello
+
+### Let's talk, for real.
+
+Talks and review, courses and training, advisory work, project collaboration, media interviews. Tell me your context and the blockers you're hitting — we start with a technical assessment.
+
+CollaborationTalks / Courses / Advisory / Projects
+
+Whether it's a technical bottleneck, product delivery, or an event invitation, tell me your context and goals. We'll start with a practical technical assessment, then decide whether to work together.
+
+Timezone: UTC+8 (Suzhou / Beijing, China) · Response: typically within 24–48 hours
+
+01 Talks / Review
+
+Conferences, university talks, reviews, and panels — deep enough for engineers, clear enough for non-technical audiences.
+
+02 Courses / Training
+
+Hands-on team training on embodied AI OS, DORA development, and real-robot troubleshooting.
+
+03 Advisory / Projects
+
+High latency or jitter when connecting AI models to robots, or migrating to domestic chips, OpenHarmony, and NearLink on real hardware.
+
+04 Media / Interviews
+
+Frontline embodied AI trends, robot systems software, open-source communities, and engineering practice.
+
+GITHUBgithub.com/LeonRust ↗3D ENGINEgpujs.org ↗COMMUNITYdoracc.com ↗COMPANYhuanguosoft.com ↗
+
+BASED IN CHINA? / WECHAT WORK
+
+Prefer WeChat Work?
+
+Scan to add directly and note what you're reaching out about.
+
+SCAN / WECHAT WORKWeChat WorkScan to add and chat directly
+
+### Privacy — https://liyang.me/en/privacy.html
+
+Privacy / Data & Contact
+
+### Your details,only for this conversation.
+
+This page covers the contact form and analytics on liyang.me: what is collected, why, how long it is kept, and how to have it deleted.
+
+Effective2026-11-30
+
+Scopeliyang.me / en
+
+Retention12 months
+
+##### 01 / Who processes it
+
+This site is run personally by Leon Li (李扬). Form data is used only to reply to your enquiry, invitation, or collaboration request. It is not added to a marketing list and is not used for advertising profiles. No email address is published; the contact page form and WeChat Work are the entry points.
+
+##### 02 / What is collected
+
+- The name, email address, and message you submit.
+
+- Your consent checkbox and the submission time.
+
+- The source page and language version, to keep the context.
+
+- Browser user agent and referring page, to debug failed submissions and detect abuse.
+
+- An irreversible hash of your IP address, used for rate limiting and anti-abuse. The raw IP is not stored.
+
+##### 03 / Why it is processed
+
+Replying to your request is based on your consent. Rate limiting, spam prevention, and troubleshooting are legitimate interests in keeping the service secure and available. There is no automated decision-making and no marketing push.
+
+##### 04 / Where and how long
+
+The form is received through the api.liyang.me endpoint and stored in a database on a server in mainland China, kept for 12 months by default. Anti-abuse and admin audit logs are kept for 30 days. Data is deleted automatically afterwards, and you can ask for earlier deletion at any time.
+
+##### 05 / Sharing
+
+Two processors are necessary: the cloud provider (Alibaba Cloud) for compute and storage, and WeCom (Tencent) to push a notification to my work group. Your data is not sold, rented, or shared with anyone else, and it is not transferred across borders.
+
+##### 06 / Security
+
+HTTPS everywhere; rate limits, a honeypot, and content scoring on the form; the database is reachable only from the host; logs are redacted and never contain your email or message body; the admin API requires a separate token and records an audit trail.
+
+##### 07 / Your rights
+
+You can request access, correction, or deletion of what you submitted, and you can withdraw consent. Use the contact form and mark the message “privacy request”; I usually respond within 15 business days. After withdrawal I stop processing based on that consent.
+
+##### 08 / Analytics and cookies
+
+The site uses Baidu Analytics to understand page traffic, which may set third-party cookies. The site itself sets no login cookie and does no cross-site tracking. You can block the analytics script in your browser or with an extension; browsing and the contact form keep working.
+
+##### 09 / Minors
+
+This site is aimed at adults for technical and professional exchange and does not collect information from minors. If something was submitted by mistake, contact me and it will be removed.
+
+##### 10 / Changes and contact
+
+The effective date at the top changes whenever this page is updated. For any privacy question, use the contact form and explain what you need.
