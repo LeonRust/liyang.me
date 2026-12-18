@@ -6,7 +6,7 @@ Leon Li（李扬）的个人品牌站静态源码与部署产物仓库：系统�
 - 英文镜像：<https://liyang.me/en/>
 - 站点类型：纯静态 HTML / CSS / JavaScript
 - 站点语言：简体中文（默认）+ English
-- 线上部署：GitHub Pages（通过 `.github/workflows/pages.yml` 自动发布 `dist/` 目录，绑定自定义域名 `liyang.me`）；也可同步上传 `dist/` 至阿里云 OSS + ESA
+- 线上部署：GitHub Pages（通过 `.github/workflows/pages.yml` 自动发布 `dist/` 目录，源站域名 `github-pages-origin.liyang.me`）+ 阿里云 ESA 边缘加速（主域名 `liyang.me`）
 
 页面由 HTML 直接维护，样式与脚本各有一份可读源码和一份压缩产物；`dist/` 是唯一用于线上发布的部署目录。
 
